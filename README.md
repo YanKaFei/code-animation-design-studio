@@ -78,7 +78,7 @@ There is no model here. No upload, no queue, no black box. **The film is code** 
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
   A["Brief"] --> B["VisualConstructionPlan v2<br/>(written by the agent)"]
   B --> C{"Creative Router"}
   C -->|"FAST"| D["DirectorPlan"]

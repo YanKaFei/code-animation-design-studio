@@ -78,11 +78,11 @@
 ## 작동 방식
 
 ```mermaid
-flowchart LR
-  A["브리프"] --> B["VisualConstructionPlan v2<br/>(에이전트가 작성)"]
+flowchart TD
+  A["브리프"] --> B["VisualConstructionPlan v2<br/>(에이전트 작성)"]
   B --> C{"Creative Router"}
   C -->|"FAST"| D["DirectorPlan"]
-  C -->|"CUSTOM / HYBRID"| E["프로젝트 모듈<br/>(타입 지정, 샌드박스 평가)"]
+  C -->|"CUSTOM / HYBRID"| E["프로젝트 모듈<br/>(타입 지정 / 샌드박스 평가)"]
   D --> F["MotionIR v1"]
   E --> F
   F --> G["Remotion<br/>순수 프레임 함수"]

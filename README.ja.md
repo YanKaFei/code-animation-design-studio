@@ -78,11 +78,11 @@
 ## 仕組み
 
 ```mermaid
-flowchart LR
+flowchart TD
   A["ブリーフ"] --> B["VisualConstructionPlan v2<br/>（エージェントが執筆）"]
   B --> C{"Creative Router"}
   C -->|"FAST"| D["DirectorPlan"]
-  C -->|"CUSTOM / HYBRID"| E["プロジェクトモジュール<br/>（型付き・サンドボックス評価）"]
+  C -->|"CUSTOM / HYBRID"| E["プロジェクトモジュール<br/>（型付き / サンドボックス評価）"]
   D --> F["MotionIR v1"]
   E --> F
   F --> G["Remotion<br/>純粋なフレーム関数"]
