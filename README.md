@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Code Animation Design Studio" width="100%">
+  <img src="assets/banner.svg" alt="代码动画设计工作室" width="100%">
 </div>
 
 <p align="center">
-  <a href="README.zh-CN.md">简体中文</a> ·
-  <b>English</b> ·
+  <b>简体中文</b> ·
+  <a href="README.en.md">English</a> ·
   <a href="README.ko.md">한국어</a> ·
   <a href="README.ja.md">日本語</a>
 </p>
@@ -18,83 +18,82 @@
   <img src="https://img.shields.io/badge/status-internal%20alpha-orange?style=flat-square" alt="status">
 </p>
 
-<h3 align="center">Turn one brief into a deterministic, reviewable motion film — written as code.</h3>
+<h3 align="center">把一句创意，变成确定性、可审片、可回滚的代码动画。</h3>
 
 <p align="center">
-  A <b>Codex plugin</b> and <b>DeepSeek Harness–ready</b> toolchain for code-driven motion design.<br>
-  <code>MotionIR → Remotion → MP4</code>, with frame-exact review evidence and a final gate that refuses to ship films nobody has watched.
+  面向 Agent 的代码动画工作台：<b>Codex 插件</b>，同时支持 <b>DeepSeek Harness</b> 直接调用。<br>
+  <code>MotionIR → Remotion → MP4</code>，逐帧审片证据，以及一道"没人看过就不许交付"的最终闸门。
 </p>
 
-<p align="center">
-  <a href="assets/media/demo.mp4"><img src="assets/media/demo.webp" alt="12-second motion design demo" width="880"></a>
-</p>
+## 四条片子，先看运动
 
-<p align="center">
-  <sub>▶︎ 12-second mechanism demo · click to play the full-quality MP4 (1920×462, 30 fps, rendered by this toolchain itself)</sub>
-</p>
+<p align="center"><sub>全部由本工具链渲染 · 每条 2–3 秒 · 自动循环</sub></p>
+
+<p align="center"><img src="assets/media/clips/01-assemble.webp" alt="逐字拼装" width="100%"></p>
+<p align="center"><sub><b>01 · 逐字拼装</b>　乱码逐字解析，拼出开场短词</sub></p>
+
+<p align="center"><img src="assets/media/clips/02-type.webp" alt="字形挤压回弹" width="100%"></p>
+<p align="center"><sub><b>02 · 字形回弹</b>　主视觉字形压缩、过冲，然后落定</sub></p>
+
+<p align="center"><img src="assets/media/clips/03-portal.webp" alt="符号场与传送门" width="100%"></p>
+<p align="center"><sub><b>03 · 符号场与传送门</b>　字符场接管画面，星形变形成箭头</sub></p>
+
+<p align="center"><img src="assets/media/clips/04-land.webp" alt="词场成字" width="100%"></p>
+<p align="center"><sub><b>04 · 词场成字</b>　密集字符收束成品牌名，画面落定</sub></p>
+
+<p align="center"><sub>完整 12 秒成片 → <a href="assets/media/demo.mp4">demo.mp4</a> · 1920×462 / 30 fps / 3 MB</sub></p>
 
 ---
 
-## Not another prompt-to-video model
+## 这不是又一个"提示词生成视频"
 
-There is no model here. No upload, no queue, no black box. **The film is code** — a `film.json`, a MotionIR track and a Remotion project you can read, diff, rewind and re-render. The agent writes the film; the CLI proves it was rendered, proves every frame is stable, and refuses to call it finished until a human has actually watched it.
+这里没有模型、没有上传、没有排队、没有黑盒。**影片就是代码**——一份 `film.json`、一条 MotionIR 轨道、一个可读、可 diff、可倒带、可重渲的 Remotion 工程。Agent 负责写片，CLI 负责证明它真的被渲染、每一帧都稳定，并且在没人真正看片之前拒绝宣布完成。
 
 | | |
 |---|---|
-| **48** CLI commands | plan, validate, compile, render, review, bind evidence |
-| **8** agent skills | one main entry + camera, typography, music, captions, kinetic UI… |
-| **4** integrated capabilities | structured field, carrier takeover, material typography, 2.5D stage |
-| **5** offline reference packs | 1,674 hash-pinned files, 49 transitions, 8 clip grammars |
+| **48** 个 CLI 命令 | 规划、校验、编译、渲染、审片、证据绑定 |
+| **8** 个 Agent Skill | 主入口 + 镜头、字体、配乐、字幕、动态 UI…… |
+| **4** 个正式集成能力 | 结构化信息场、载体接管、材料字体、2.5D 空间舞台 |
+| **5** 个离线参考库 | 1,674 个哈希固化的文件、49 种转场、8 种片段语法 |
 
-## Why it is different
+## 它凭什么不一样
 
-- **Deterministic by construction.** Project source is scanned for `Math.random`, `Date.now`, `performance.now`, `requestAnimationFrame` and CSS animation. Every frame is a pure function of `frame`. `review` re-renders sampled frames after other seeks — in our test all four repeat probes came back byte-identical.
-- **Evidence, not adjectives.** `qa-evidence` binds the video, the plan, the source and every extracted frame/clip by SHA-256. Change one byte and the review record stops vouching for it.
-- **An editable project, not an export.** You get `film.json`, `MotionIR.json`, TSX components and a lockfile — not a rendered blob you can never touch again.
-- **Agent-native, human-final.** Skills and CLI are built for Codex / DeepSeek Harness to drive; the creative plan is written by the agent, the delivery decision stays with a person.
-- **Local only.** No MCP server, no remote account, no telemetry, no generated-video API. Chrome and ffmpeg run on your machine.
+- **确定性是构造出来的，不是口号。** 项目源码会被扫描 `Math.random`、`Date.now`、`performance.now`、`requestAnimationFrame` 与 CSS 动画；每一帧都只是 `frame` 的纯函数。`review` 会在其它 seek 之后重渲采样帧——本次实测 4 个重复探针全部字节一致。
+- **用证据说话，不用形容词。** `qa-evidence` 把视频、计划、源码和每一个抽取帧/短片用 SHA-256 绑在一起。改动一个字节，旧的审片记录立刻失效。
+- **交付的是可编辑工程，不是导出物。** 你会拿到 `film.json`、`MotionIR.json`、TSX 组件和锁文件，而不是一个再也改不动的成片。
+- **Agent 干活，人拍板。** Skill 与 CLI 为 Codex / DeepSeek Harness 设计；创意方案由 Agent 写，最终交付决定权在人。
+- **纯本地。** 没有 MCP 服务、没有远程账户、没有埋点、没有生成视频 API。Chrome 和 ffmpeg 都跑在你自己机器上。
 
-## What is inside
+## 里面有什么
 
-<table>
-<tr>
-<td width="50%"><img src="assets/frames/hero-type.png" alt="Kinetic typography"></td>
-<td width="50%"><img src="assets/frames/portal.png" alt="Symbol field and portal"></td>
-</tr>
-<tr>
-<td align="center"><sub><b>Kinetic typography</b> — per-glyph assembly, squeeze, scramble, settle</sub></td>
-<td align="center"><sub><b>Symbol fields & portal handoff</b> — a shared ring carries attention across shots</sub></td>
-</tr>
-</table>
+- **MotionIR v1** — 全局帧、实体、事件、属性轨道与共享元素，编译进既有 Remotion 渲染器，不另造一套时间轴。
+- **StructuredInformationField** — 背景文字主动为标题或歌词让出阅读空间（`MAKE_ROOM_FOR_ANCHOR`）。
+- **VisualCarrierTakeover** — 两段式载体交接，同一个视觉载体存活过剪辑点。
+- **TypographyMaterialField** — 宏观文字分解为持续的材料场，再重新聚合。
+- **SpatialStage（有限 2.5D）** — 带深度投影、区域绑定与表面附着的平面舞台，不是通用 3D 引擎。
+- **音乐 / 歌词时间轴（部分完成）** — librosa 分析、规范帧、`MusicEventRef → MotionIR` 绑定；自动演唱对齐**尚未验证**。
+- **参考效果库** — 5 个 MIT 参考包、49 种 Canvas 转场、8 种片段语法、Lemo CRT，支持离线检索与导出。
 
-- **MotionIR v1** — global-frame entities, events, property tracks and shared elements, compiled into the existing Remotion renderer. No second timeline.
-- **StructuredInformationField** — background type actively opens a reading gap for a title or lyric (`MAKE_ROOM_FOR_ANCHOR`).
-- **VisualCarrierTakeover** — a two-phrase handoff where the same carrier survives the cut.
-- **TypographyMaterialField** — macro text decomposes into a persistent material field and reassembles.
-- **SpatialStage (bounded 2.5D)** — a planar stage with depth projection, region binding and surface-attached type; not a general 3D engine.
-- **Music / lyrics timeline (partial)** — librosa analysis, canonical frames and `MusicEventRef → MotionIR` binding; automatic singing alignment is **not validated**.
-- **Reference library** — five MIT-licensed packs, 49 canvas transitions, 8 clip grammars, Lemo CRT, offline search and export.
-
-## How it works
+## 工作流
 
 <p align="center">
   <img src="assets/pipeline-v2.svg" alt="Creative pipeline: brief → plan → route → MotionIR → Remotion → review gate" width="100%">
 </p>
 
-1. **Brief** — `creative-start` records the brief hash.
-2. **Construction plan** — the agent writes *what visibly changes*, not a style card.
-3. **Route** — `creative-route` maps mechanisms onto integrated capabilities, or returns an explicit capability gap.
-4. **Compile** — FAST compiles a DirectorPlan; CUSTOM/HYBRID scaffolds an isolated project module for the agent to author.
-5. **Render** — MotionIR drives Remotion; every frame is deterministic.
-6. **Review** — stills at every score event, transition and landing, plus repeated seeks; the human watches at normal speed.
-7. **Ship** — `render --final` only after a current, frame-complete review; evidence stays bound to the exact bytes.
+1. **Brief** — `creative-start` 记录创意哈希。
+2. **建构计划** — Agent 写"什么可见地发生了变化"，而不是一张风格卡。
+3. **路由** — `creative-route` 把机制映射到已集成能力，缺什么就明确返回能力缺口。
+4. **编译** — FAST 编译 DirectorPlan；CUSTOM / HYBRID 生成隔离工程，由 Agent 编写项目模块。
+5. **渲染** — MotionIR 驱动 Remotion，逐帧确定性求值。
+6. **审片** — 每个事件起点、峰值、峰后、落定都取帧，再做重复 seek；人按原速看片。
+7. **交付** — 只有在当前源码、完整审片记录齐备后，`render --final` 才放行；证据始终绑定到那份字节。
 
-## Quick start
+## 快速开始
 
-**Requirements:** macOS arm64 · Node ≥ 22 · Google Chrome · `ffmpeg` and `ffprobe` on your `PATH`.
+**环境要求：** macOS arm64 · Node ≥ 22 · Google Chrome · `PATH` 中有 `ffmpeg` 与 `ffprobe`。
 
 ```bash
-# ffmpeg + ffprobe (the repo intentionally does not ship the 47 MB GPL binary)
+# ffmpeg + ffprobe（仓库有意不打包 47 MB 的 GPL 二进制）
 brew install ffmpeg
 
 git clone https://github.com/YanKaFei/code-animation-design-studio.git
@@ -102,34 +101,34 @@ cd code-animation-design-studio/plugin
 npm ci --omit=dev --ignore-scripts
 node scripts/framecode.mjs doctor
 
-# create the original 12-second mechanism demo
+# 生成原创的 12 秒机制演示
 node scripts/framecode.mjs init --project ~/Films/hello --motion-demo
 cd ~/Films/hello && npm ci && cd -
 
-# technical review → draft render
+# 技术审片 → 草稿渲染
 node scripts/framecode.mjs review --project ~/Films/hello
 node scripts/framecode.mjs render --project ~/Films/hello --out ~/Films/hello/draft.mp4
 ```
 
-Then open `~/Films/hello/review/`, watch the frames, play the MP4 at normal speed, write an honest `review/visual-review.json`, and only then:
+然后打开 `~/Films/hello/review/` 看帧、按原速播放 MP4，诚实地写 `review/visual-review.json`，之后才：
 
 ```bash
 node scripts/framecode.mjs render --project ~/Films/hello --out ~/Films/hello/final.mp4 --final
 ```
 
-> Environment overrides: `FRAMECODE_CHROME` for the browser, `KINETIC_FFMPEG` for a custom ffmpeg build.
+> 环境变量：`FRAMECODE_CHROME` 指定浏览器，`KINETIC_FFMPEG` 指定自编译 ffmpeg。
 
-## Works with Codex
+## 在 Codex 里使用
 
-This repository is a local plugin marketplace: [`plugin/`](plugin) is the plugin, [`.agents/plugins/marketplace.json`](.agents/plugins/marketplace.json) is the marketplace entry.
+本仓库本身就是一个本地插件市场：[`plugin/`](plugin) 是插件，[`.agents/plugins/marketplace.json`](.agents/plugins/marketplace.json) 是市场入口。
 
-- Open the repository in Codex and enable **Code Animation Design Studio**, or point your local plugin directory at `plugin/`.
-- Invoke `$code-animation-design-studio`.
-- Read [`plugin/skills/code-animation-design-studio/SKILL.md`](plugin/skills/code-animation-design-studio/SKILL.md) for the full creative workflow.
+- 在 Codex 中打开本仓库，启用 **代码动画设计 · 统一版**；或把本地插件目录指向 `plugin/`。
+- 调用 `$code-animation-design-studio`。
+- 完整创作流程见 [`plugin/skills/code-animation-design-studio/SKILL.md`](plugin/skills/code-animation-design-studio/SKILL.md)。
 
-## Works with DeepSeek Harness
+## 在 DeepSeek Harness 里使用
 
-The CLI is harness-agnostic — any agent with a shell can drive it. DSH also reads the skills directly (symlinks are supported):
+CLI 不绑定具体宿主——任何有 shell 的 Agent 都能驱动。DSH 还支持直接软链 Skill：
 
 ```bash
 git clone https://github.com/YanKaFei/code-animation-design-studio.git ~/code-animation-design-studio
@@ -138,81 +137,81 @@ for s in ~/code-animation-design-studio/plugin/skills/code-animation-design-stud
 done
 ```
 
-Then ask for `$code-animation-design-studio`, or invoke the CLI directly:
+之后直接说 `$code-animation-design-studio`，或调用 CLI：
 
 ```bash
 node ~/code-animation-design-studio/plugin/scripts/framecode.mjs capabilities
 ```
 
-> This project's own analysis run — doctor, 4/4 smoke tests, 31 review stills, a 360-frame MP4 render and a reference-video study — was executed inside **DeepSeek Harness**. See [`docs/DSH.md`](docs/DSH.md).
+> 本项目的分析实测——doctor、4/4 冒烟、31 张审片静帧、360 帧 MP4 渲染、参考视频拆解——全部在 **DeepSeek Harness** 中执行。详见 [`docs/DSH.md`](docs/DSH.md)。
 
-## Capabilities & status
+## 能力与状态
 
-| Capability | What it does | Renderer | Status |
+| 能力 | 做什么 | 渲染器 | 状态 |
 |---|---|---|---|
-| `StructuredInformationField` | type field opens a reading gap for an anchor | SVG | `INTEGRATED / NOT_VALIDATED` |
-| `VisualCarrierTakeover` | two-phrase carrier handoff across a cut | SVG | `INTEGRATED / NOT_VALIDATED` |
-| `TypographyMaterialField` | macro text ⇄ persistent material field | SVG | `INTEGRATED / NOT_VALIDATED` |
-| `SpatialStage` | bounded 2.5D planar stage, depth projection | ThreeCanvas | `INTEGRATED / NOT_VALIDATED` |
-| `TypographyTransformation` | legacy transform, partially transferred | SVG | `PARTIALLY_TRANSFERRED` |
-| `ProceduralGlyphRadialField` | experimental glyph field | SVG | `EXPERIMENTAL` |
+| `StructuredInformationField` | 信息场为锚点让出阅读空间 | SVG | `INTEGRATED / NOT_VALIDATED` |
+| `VisualCarrierTakeover` | 两段式载体跨剪辑交接 | SVG | `INTEGRATED / NOT_VALIDATED` |
+| `TypographyMaterialField` | 宏观文字 ⇄ 持续材料场 | SVG | `INTEGRATED / NOT_VALIDATED` |
+| `SpatialStage` | 有限 2.5D 平面舞台与深度投影 | ThreeCanvas | `INTEGRATED / NOT_VALIDATED` |
+| `TypographyTransformation` | 旧版字形变换，部分迁移 | SVG | `PARTIALLY_TRANSFERRED` |
+| `ProceduralGlyphRadialField` | 实验性字形场 | SVG | `EXPERIMENTAL` |
 
-Run `node scripts/framecode.mjs capabilities` for the machine-readable truth. **“Integrated” means it is wired into the render path — not that a directed film has validated it.** None of the four is `VALIDATED` yet, and the project says so in the CLI, the docs and this table.
+运行 `node scripts/framecode.mjs capabilities` 可得到机器可读的真相。**"集成"只代表接进了渲染路径，不代表已经被一部真实作品验证。** 四个能力目前都不是 `VALIDATED`——CLI、文档和这张表都如实这么写。
 
-## Quality gates, not vibes
+## 质量闸门，不是感觉
 
-<img src="assets/media/terminal.png" alt="doctor, review, render, final gate" width="100%">
+<img src="assets/media/terminal.png" alt="doctor、review、render 与最终闸门" width="100%">
 
-- `preflight` rejects non-frame animation in project source before a single pixel is rendered.
-- `review` samples every event's start, peak, after-peak and landing, then repeats seeks; different pixels are a hard error.
-- `render` stages output in a same-volume temp directory, re-checks film and source hashes, and publishes with an exclusive hard link — it will not overwrite your previous take.
-- `render --final` requires a **current-source** review record covering playback, audio and every score peak. A technical pass is never an aesthetic pass.
-- `qa-evidence` produces a hash-bound bundle: video, plan, source, frames, clips, detector applicability.
+- `preflight` 在渲染第一个像素之前，拒绝项目源码里的非帧动画。
+- `review` 对每个事件的起点、峰值、峰后、落定取帧，再做重复 seek；像素不同就是硬错误。
+- `render` 先写同卷临时目录，复查 film 与源码哈希，再用独占硬链接发布——不会覆盖你上一版。
+- `render --final` 要求一份**当前源码**的审片记录，覆盖原速观看、听审与全部 score 峰值。技术通过永远不等于审美通过。
+- `qa-evidence` 产出哈希绑定的证据包：视频、计划、源码、静帧、短片、检测器适用性。
 
-## Honest limits
+## 诚实的边界
 
-- **Internal alpha** (`3.0.0-alpha.7`). This is not a finished 3.0, and the four integrated capabilities are not yet validated by a real directed film.
-- **macOS arm64 only** in practice: the verified ffmpeg, Chrome path and `say` voice path are macOS. Windows/Linux are untested.
-- **No bundled ffmpeg/ffprobe** (GPL + size). Install them yourself; `doctor` will tell you what is missing.
-- **The CLI does not create films.** Creative reasoning and project code come from the agent; the CLI validates, compiles and renders.
-- **Human review is required** for final delivery — by design, and it is a procedural guardrail, not a cryptographic proof of human presence.
-- **Not in scope:** AI video generation, cloud rendering, multi-user collaboration.
+- **内部 Alpha**（`3.0.0-alpha.7`）。不是完成态的 3.0，四个已集成能力还没有被真实导演作品验证。
+- **实际只验证 macOS arm64**：ffmpeg、Chrome 路径与 `say` 语音链路都是 macOS。Windows / Linux 未测试。
+- **不打包 ffmpeg / ffprobe**（GPL 与体积原因），需要自行安装；缺什么 `doctor` 会告诉你。
+- **CLI 不负责创作。** 创意推理与项目代码由 Agent 完成；CLI 只做校验、编译、渲染。
+- **最终交付必须人工审片**——这是流程约束，不是"宿主级密码学证明"。
+- **不包含：** AI 视频生成、云端渲染、多人协作。
 
-## Repository map
+## 仓库结构
 
 ```
 .
-├── assets/                  banner, demo video, stills, terminal card
-├── docs/                    project-level docs (this repo)
-├── plugin/                  the Codex plugin
-│   ├── skills/              8 agent skills
-│   ├── scripts/             48 CLI commands and workflows
-│   ├── runtime/             browser / audio / render runtime
-│   ├── templates/remotion/  Remotion template, MotionIR, capabilities
-│   ├── schemas/             film, IR, music timeline, construction plan
-│   ├── docs/                architecture, QA protocol, migration, references
-│   ├── vendor/              5 hash-pinned reference packs + licenses
-│   └── examples/            briefs and studio-design samples
-└── .agents/plugins/         local Codex marketplace entry
+├── assets/                  横幅、演示视频、静帧、终端卡片
+├── docs/                   仓库级文档（DSH 接入等）
+├── plugin/                  Codex 插件本体
+│   ├── skills/              8 个 Agent Skill
+│   ├── scripts/             48 个 CLI 命令与工作流
+│   ├── runtime/             浏览器 / 音频 / 渲染运行时
+│   ├── templates/remotion/  Remotion 模板、MotionIR、能力渲染器
+│   ├── schemas/             film、IR、音乐时间轴、建构计划
+│   ├── docs/                架构、审片协议、迁移、参考库
+│   ├── vendor/              5 个哈希固化的参考包与许可
+│   └── examples/            创意与导演样例
+└── .agents/plugins/         本地 Codex 市场入口
 ```
 
-## Documentation
+## 文档
 
-| Document | What it covers |
+| 文档 | 内容 |
 |---|---|
-| [Unified workflow](plugin/docs/UNIFIED_INTERNAL_ALPHA_WORKFLOW.md) | brief → construction plan → route → compile → review |
-| [MotionIR v1](plugin/docs/architecture/MOTION_IR_V1.md) | global frames, entities, events, shared elements |
-| [Project module authoring](plugin/docs/PROJECT_MODULE_AUTHORING.md) | writing and approving project-local code |
-| [QA evidence protocol](plugin/docs/QA_EVIDENCE_PROTOCOL.md) | hash-bound review bundles and invalidation rules |
-| [Reference library](plugin/docs/REFERENCE_LIBRARY.md) | 5 packs, 49 transitions, 8 grammars |
-| [Studio compatibility](plugin/docs/STUDIO_COMPATIBILITY.md) | migrating 2.1 projects |
-| [Third-party notices](plugin/THIRD_PARTY.md) | versions, licenses and scope |
+| [统一创作工作流](plugin/docs/UNIFIED_INTERNAL_ALPHA_WORKFLOW.md) | Brief → 建构计划 → 路由 → 编译 → 审片 |
+| [MotionIR v1](plugin/docs/architecture/MOTION_IR_V1.md) | 全局帧、实体、事件、共享元素 |
+| [项目模块创作](plugin/docs/PROJECT_MODULE_AUTHORING.md) | 编写与批准项目级代码 |
+| [审片证据协议](plugin/docs/QA_EVIDENCE_PROTOCOL.md) | 哈希绑定与失效规则 |
+| [参考效果库](plugin/docs/REFERENCE_LIBRARY.md) | 5 个参考包、49 种转场、8 种语法 |
+| [版本兼容与迁移](plugin/docs/STUDIO_COMPATIBILITY.md) | 接续 2.1 工程 |
+| [第三方来源](plugin/THIRD_PARTY.md) | 版本、许可与集成范围 |
 
-## License & credits
+## 许可与致谢
 
-Original code in this repository is released under the **MIT License** — see [LICENSE](LICENSE). Bundled third-party material keeps its own license: Remotion, Three.js, threejs-previz, Archivo / IBM Plex Mono / ZCOOL fonts, and five MIT reference packs. The FFmpeg binary is **not** redistributed; if you add one, GPL obligations apply. Full details in [plugin/THIRD_PARTY.md](plugin/THIRD_PARTY.md).
+本仓库自有代码以 **MIT License** 发布——见 [LICENSE](LICENSE)。随包第三方内容保留各自许可：Remotion、Three.js、threejs-previz、Archivo / IBM Plex Mono / ZCOOL 字体，以及 5 个 MIT 参考包。**不分发** FFmpeg 二进制；若你自行加入，需遵守 GPL 义务。完整说明见 [plugin/THIRD_PARTY.md](plugin/THIRD_PARTY.md)。
 
 <p align="center">
-  <sub>Built by <a href="https://github.com/YanKaFei">SaltCoffee</a> · 中文 · English · 한국어 · 日本語</sub><br>
-  <sub>If this saves you a render, a star helps other motion people find it.</sub>
+  <sub>由 <a href="https://github.com/YanKaFei">SaltCoffee</a> 制作 · 中文 · English · 한국어 · 日本語</sub><br>
+  <sub>如果它帮你省下了一次渲染，一颗 Star 能让更多做动效的人找到它。</sub>
 </p>

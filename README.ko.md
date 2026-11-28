@@ -3,8 +3,8 @@
 </div>
 
 <p align="center">
-  <a href="README.zh-CN.md">简体中文</a> ·
-  <a href="README.md">English</a> ·
+  <a href="README.md">简体中文</a> ·
+  <a href="README.en.md">English</a> ·
   <b>한국어</b> ·
   <a href="README.ja.md">日本語</a>
 </p>
@@ -25,13 +25,23 @@
   <code>MotionIR → Remotion → MP4</code>, 프레임 단위 검토 증거, 그리고 "아무도 보지 않은 영상은 내보내지 않는다"는 최종 게이트.
 </p>
 
-<p align="center">
-  <a href="assets/media/demo.mp4"><img src="assets/media/demo.webp" alt="12초 메커니즘 데모" width="880"></a>
-</p>
+## 짧은 루프 네 개, 그다음 전체 영상
 
-<p align="center">
-  <sub>▶︎ 12초 메커니즘 데모 · 클릭하면 원본 화질 MP4 재생 (1920×462, 30 fps, 이 툴체인으로 직접 렌더링)</sub>
-</p>
+<p align="center"><sub>이 툴체인으로 직접 렌더링 · 각 2–3초 · 자동 반복</sub></p>
+
+<p align="center"><img src="assets/media/clips/01-assemble.webp" alt="글자 조립" width="100%"></p>
+<p align="center"><sub><b>01 · 글자 조립</b> — 스크램블이 열리는 단어로 풀립니다</sub></p>
+
+<p align="center"><img src="assets/media/clips/02-type.webp" alt="타입 압축" width="100%"></p>
+<p align="center"><sub><b>02 · 타입 압축</b> — 히어로 라인이 압축·오버슈트한 뒤 정착합니다</sub></p>
+
+<p align="center"><img src="assets/media/clips/03-portal.webp" alt="심볼 필드와 포털" width="100%"></p>
+<p align="center"><sub><b>03 · 심볼 필드와 포털</b> — 심볼 필드가 화면을 인수하고 별이 화살표로 변형됩니다</sub></p>
+
+<p align="center"><img src="assets/media/clips/04-land.webp" alt="단어가 이름이 되다" width="100%"></p>
+<p align="center"><sub><b>04 · 단어가 이름이 되다</b> — 밀집 필드가 브랜드 라인으로 수렴합니다</sub></p>
+
+<p align="center"><sub>전체 12초 영상 → <a href="assets/media/demo.mp4">demo.mp4</a> · 1920×462 / 30 fps / 3 MB</sub></p>
 
 ---
 
@@ -55,17 +65,6 @@
 - **완전 로컬.** MCP 서버, 원격 계정, 텔레메트리, 생성형 영상 API가 없습니다. Chrome과 ffmpeg는 당신의 컴퓨터에서 실행됩니다.
 
 ## 무엇이 들어 있나
-
-<table>
-<tr>
-<td width="50%"><img src="assets/frames/hero-type.png" alt="키네틱 타이포그래피"></td>
-<td width="50%"><img src="assets/frames/portal.png" alt="심볼 필드와 포털"></td>
-</tr>
-<tr>
-<td align="center"><sub><b>키네틱 타이포그래피</b> — 글자별 조립, 압축, 스크램블, 정착</sub></td>
-<td align="center"><sub><b>심볼 필드와 공유 요소</b> — 하나의 링이 컷을 넘어 시선을 운반</sub></td>
-</tr>
-</table>
 
 - **MotionIR v1** — 전역 프레임, 엔티티, 이벤트, 속성 트랙, 공유 요소를 기존 Remotion 렌더러로 컴파일합니다. 두 번째 타임라인은 없습니다.
 - **StructuredInformationField** — 배경 타이포가 제목이나 가사에 읽기 공간을 비켜 줍니다 (`MAKE_ROOM_FOR_ANCHOR`).

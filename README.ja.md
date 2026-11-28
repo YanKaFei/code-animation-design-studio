@@ -3,8 +3,8 @@
 </div>
 
 <p align="center">
-  <a href="README.zh-CN.md">简体中文</a> ·
-  <a href="README.md">English</a> ·
+  <a href="README.md">简体中文</a> ·
+  <a href="README.en.md">English</a> ·
   <a href="README.ko.md">한국어</a> ·
   <b>日本語</b>
 </p>
@@ -25,13 +25,23 @@
   <code>MotionIR → Remotion → MP4</code>。フレーム単位のレビュー証跡と、「誰も観ていない映像は納品しない」最終ゲート。
 </p>
 
-<p align="center">
-  <a href="assets/media/demo.mp4"><img src="assets/media/demo.webp" alt="12 秒のメカニズムデモ" width="880"></a>
-</p>
+## 4 本のショートループ、そして本編
 
-<p align="center">
-  <sub>▶︎ 12 秒のメカニズムデモ · クリックでフル画質 MP4 を再生（1920×462、30 fps、このツールチェーン自身でレンダリング）</sub>
-</p>
+<p align="center"><sub>このツールチェーンで直接レンダリング · 各 2〜3 秒 · 自動ループ</sub></p>
+
+<p align="center"><img src="assets/media/clips/01-assemble.webp" alt="文字の組み立て" width="100%"></p>
+<p align="center"><sub><b>01 · 文字の組み立て</b> — スクランブルが開幕の言葉に解ける</sub></p>
+
+<p align="center"><img src="assets/media/clips/02-type.webp" alt="タイプの圧縮" width="100%"></p>
+<p align="center"><sub><b>02 · タイプの圧縮</b> — ヒーロー行が圧縮・オーバーシュートして着地</sub></p>
+
+<p align="center"><img src="assets/media/clips/03-portal.webp" alt="シンボルフィールドとポータル" width="100%"></p>
+<p align="center"><sub><b>03 · シンボルフィールドとポータル</b> — シンボルフィールドが画面を引き継ぎ、星が矢印へ変形</sub></p>
+
+<p align="center"><img src="assets/media/clips/04-land.webp" alt="言葉が名前になる" width="100%"></p>
+<p align="center"><sub><b>04 · 言葉が名前になる</b> — 密集フィールドがブランド名へ収束</sub></p>
+
+<p align="center"><sub>本編 12 秒 → <a href="assets/media/demo.mp4">demo.mp4</a> · 1920×462 / 30 fps / 3 MB</sub></p>
 
 ---
 
@@ -55,17 +65,6 @@
 - **完全ローカル。** MCP サーバー、リモートアカウント、テレメトリ、生成動画 API はありません。Chrome と ffmpeg はあなたのマシンで動きます。
 
 ## 中身
-
-<table>
-<tr>
-<td width="50%"><img src="assets/frames/hero-type.png" alt="キネティック・タイポグラフィ"></td>
-<td width="50%"><img src="assets/frames/portal.png" alt="シンボルフィールドとポータル"></td>
-</tr>
-<tr>
-<td align="center"><sub><b>キネティック・タイポグラフィ</b> — 文字ごとの組み立て、圧縮、スクランブル、着地</sub></td>
-<td align="center"><sub><b>シンボルフィールドと共有要素</b> — ひとつのリングがカットを越えて視線を運ぶ</sub></td>
-</tr>
-</table>
 
 - **MotionIR v1** — グローバルフレーム、エンティティ、イベント、プロパティトラック、共有要素を既存の Remotion レンダラーへコンパイル。第二のタイムラインはありません。
 - **StructuredInformationField** — 背景の文字がタイトルや歌詞のために読みの余白を空けます（`MAKE_ROOM_FOR_ANCHOR`）。
