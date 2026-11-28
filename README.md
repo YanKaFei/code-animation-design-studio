@@ -2,11 +2,16 @@
   <img src="assets/banner.svg" alt="代码动画设计工作室" width="100%">
 </div>
 
+<h1 align="center">代码动画设计工坊</h1>
+
+<p align="center" data-ecosystem-nav="1"><sub><b>视觉生态矩阵</b> · <a href="https://github.com/YanKaFei/Costume-Director-Vault-Starter">Costume</a> · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0">Art</a> · <a href="https://github.com/YanKaFei/ascii-cinema-engine">ASCII Cinema</a> · <a href="https://github.com/YanKaFei/ascii-h3-director">ASCII H3</a> · <a href="https://github.com/YanKaFei/2d-limited-mv-studio">2D MV</a> · <a href="https://github.com/YanKaFei/virtual-heroine-atlas">Virtual Heroine</a> · <a href="https://github.com/YanKaFei/code-animation-design-studio">Code Animation</a> · <a href="https://github.com/YanKaFei/kitten-punch-screenwriting">Kitten Punch</a></sub></p>
+
 <p align="center">
-  <b>简体中文</b> ·
+  <b>中文</b> ·
   <a href="README.en.md">English</a> ·
   <a href="README.ko.md">한국어</a> ·
-  <a href="README.ja.md">日本語</a>
+  <a href="README.ja.md">日本語</a> ·
+  <a href="README.fr.md">Français</a>
 </p>
 
 <p align="center">
@@ -212,6 +217,25 @@ node ~/code-animation-design-studio/plugin/scripts/framecode.mjs capabilities
 本仓库自有代码以 **MIT License** 发布——见 [LICENSE](LICENSE)。随包第三方内容保留各自许可：Remotion、Three.js、threejs-previz、Archivo / IBM Plex Mono / ZCOOL 字体，以及 5 个 MIT 参考包。**不分发** FFmpeg 二进制；若你自行加入，需遵守 GPL 义务。完整说明见 [plugin/THIRD_PARTY.md](plugin/THIRD_PARTY.md)。
 
 <p align="center">
-  <sub>由 <a href="https://github.com/YanKaFei">SaltCoffee</a> 制作 · 中文 · English · 한국어 · 日本語</sub><br>
+  <sub>由 <a href="https://github.com/YanKaFei">SaltCoffee</a> 制作 · 中文 · English · 한국어 · 日本語 · Français</sub><br>
   <sub>如果它帮你省下了一次渲染，一颗 Star 能让更多做动效的人找到它。</sub>
 </p>
+
+---
+
+## 视觉生态矩阵
+
+八个仓库，一条从剧本到成片的视觉生产链。每个仓库可以单独使用，也可以按需拼接；五种语言版本各自独立，中文为主版本。
+
+| 模块 | 简介 |
+|---|---|
+| [Costume](https://github.com/YanKaFei/Costume-Director-Vault-Starter) | 服装视觉知识库：结构、材质、单品与完整造型 |
+| [Art](https://github.com/YanKaFei/art-aesthetic-vault-2.0) | 艺术风格库：把视觉语言拆成可验证的参考与提示词 |
+| [ASCII Cinema](https://github.com/YanKaFei/ascii-cinema-engine) | ASCII 电影引擎：240×120 字符帧与确定性渲染 |
+| [ASCII H3](https://github.com/YanKaFei/ascii-h3-director) | ASCII / 动态字体导演：把一句话编译成变形链 |
+| [2D MV](https://github.com/YanKaFei/2d-limited-mv-studio) | 2D 动画 MV 工坊：一张角色图、一首歌、一条成片 |
+| [Virtual Heroine](https://github.com/YanKaFei/virtual-heroine-atlas) | 虚拟女主角图鉴：132 位角色的设计与传播拆解 |
+| [Code Animation](https://github.com/YanKaFei/code-animation-design-studio) | 代码动画设计工坊：MotionIR → Remotion → MP4 |
+| [Kitten Punch](https://github.com/YanKaFei/kitten-punch-screenwriting) | 剧本诊断与编剧强化：14 道证据式 QC |
+
+<p align="center"><sub>视觉生态矩阵 · Visual Ecosystem Matrix</sub></p>

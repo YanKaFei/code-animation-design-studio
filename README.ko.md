@@ -2,11 +2,16 @@
   <img src="assets/banner.svg" alt="코드 애니메이션 디자인 스튜디오" width="100%">
 </div>
 
+<h1 align="center">코드 애니메이션 디자인 스튜디오</h1>
+
+<p align="center" data-ecosystem-nav="1"><sub><b>비주얼 생태계 매트릭스</b> · <a href="https://github.com/YanKaFei/Costume-Director-Vault-Starter">Costume</a> · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0">Art</a> · <a href="https://github.com/YanKaFei/ascii-cinema-engine">ASCII Cinema</a> · <a href="https://github.com/YanKaFei/ascii-h3-director">ASCII H3</a> · <a href="https://github.com/YanKaFei/2d-limited-mv-studio">2D MV</a> · <a href="https://github.com/YanKaFei/virtual-heroine-atlas">Virtual Heroine</a> · <a href="https://github.com/YanKaFei/code-animation-design-studio">Code Animation</a> · <a href="https://github.com/YanKaFei/kitten-punch-screenwriting">Kitten Punch</a></sub></p>
+
 <p align="center">
-  <a href="README.md">简体中文</a> ·
+  <a href="README.md">中文</a> ·
   <a href="README.en.md">English</a> ·
   <b>한국어</b> ·
-  <a href="README.ja.md">日本語</a>
+  <a href="README.ja.md">日本語</a> ·
+  <a href="README.fr.md">Français</a>
 </p>
 
 <p align="center">
@@ -212,6 +217,25 @@ node ~/code-animation-design-studio/plugin/scripts/framecode.mjs capabilities
 이 저장소의 자체 코드는 **MIT License**로 공개됩니다 — [LICENSE](LICENSE) 참고. 포함된 서드파티 자료는 각자의 라이선스를 유지합니다: Remotion, Three.js, threejs-previz, Archivo / IBM Plex Mono / ZCOOL 폰트, 5개 MIT 참고 팩. FFmpeg 바이너리는 **재배포하지 않습니다**. 직접 추가할 경우 GPL 의무가 적용됩니다. 자세한 내용은 [plugin/THIRD_PARTY.md](plugin/THIRD_PARTY.md).
 
 <p align="center">
-  <sub><a href="https://github.com/YanKaFei">SaltCoffee</a> 제작 · 中文 · English · 한국어 · 日本語</sub><br>
+  <sub><a href="https://github.com/YanKaFei">SaltCoffee</a> 제작 · 中文 · English · 한국어 · 日本語 · Français·</sub><br>
   <sub>렌더링 한 번을 아껴 주었다면, Star 하나가 더 많은 모션 디자이너에게 이 저장소를 알려 줍니다.</sub>
 </p>
+
+---
+
+## 비주얼 생태계 매트릭스
+
+여덟 개의 저장소, 시나리오에서 완성 영상까지 이어지는 하나의 제작 체인. 각각 단독으로도, 조합해서도 쓸 수 있습니다. 다섯 언어의 README는 서로 독립적이며, 중국어판이 기준입니다.
+
+| 모듈 | 소개 |
+|---|---|
+| [Costume](https://github.com/YanKaFei/Costume-Director-Vault-Starter) | 의상 비주얼 지식 베이스: 구조·소재·아이템·완성 룩 |
+| [Art](https://github.com/YanKaFei/art-aesthetic-vault-2.0) | 아트 스타일 아카이브: 시각 언어를 검증 가능한 근거와 프롬프트로 |
+| [ASCII Cinema](https://github.com/YanKaFei/ascii-cinema-engine) | ASCII 시네마 엔진: 240×120 문자 프레임과 결정적 렌더링 |
+| [ASCII H3](https://github.com/YanKaFei/ascii-h3-director) | ASCII / 키네틱 타이포 연출: 한 문장을 변형 체인으로 컴파일 |
+| [2D MV](https://github.com/YanKaFei/2d-limited-mv-studio) | 2D 애니메이션 MV 스튜디오: 캐릭터 이미지 하나, 노래 하나, 완성된 영상 |
+| [Virtual Heroine](https://github.com/YanKaFei/virtual-heroine-atlas) | 버추얼 히로인 도감: 132명의 디자인과 확산 분석 |
+| [Code Animation](https://github.com/YanKaFei/code-animation-design-studio) | 코드 애니메이션 스튜디오: MotionIR → Remotion → MP4 |
+| [Kitten Punch](https://github.com/YanKaFei/kitten-punch-screenwriting) | 시나리오 진단·각본 강화: 14단계 증거 기반 QC |
+
+<p align="center"><sub>비주얼 생태계 매트릭스 · Visual Ecosystem Matrix</sub></p>

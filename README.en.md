@@ -2,11 +2,16 @@
   <img src="assets/banner.svg" alt="Code Animation Design Studio" width="100%">
 </div>
 
+<h1 align="center">Code Animation Design Studio</h1>
+
+<p align="center" data-ecosystem-nav="1"><sub><b>Visual Ecosystem Matrix</b> · <a href="https://github.com/YanKaFei/Costume-Director-Vault-Starter">Costume</a> · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0">Art</a> · <a href="https://github.com/YanKaFei/ascii-cinema-engine">ASCII Cinema</a> · <a href="https://github.com/YanKaFei/ascii-h3-director">ASCII H3</a> · <a href="https://github.com/YanKaFei/2d-limited-mv-studio">2D MV</a> · <a href="https://github.com/YanKaFei/virtual-heroine-atlas">Virtual Heroine</a> · <a href="https://github.com/YanKaFei/code-animation-design-studio">Code Animation</a> · <a href="https://github.com/YanKaFei/kitten-punch-screenwriting">Kitten Punch</a></sub></p>
+
 <p align="center">
-  <a href="README.md">简体中文</a> ·
+  <a href="README.md">中文</a> ·
   <b>English</b> ·
   <a href="README.ko.md">한국어</a> ·
-  <a href="README.ja.md">日本語</a>
+  <a href="README.ja.md">日本語</a> ·
+  <a href="README.fr.md">Français</a>
 </p>
 
 <p align="center">
@@ -212,6 +217,25 @@ Run `node scripts/framecode.mjs capabilities` for the machine-readable truth. **
 Original code in this repository is released under the **MIT License** — see [LICENSE](LICENSE). Bundled third-party material keeps its own license: Remotion, Three.js, threejs-previz, Archivo / IBM Plex Mono / ZCOOL fonts, and five MIT reference packs. The FFmpeg binary is **not** redistributed; if you add one, GPL obligations apply. Full details in [plugin/THIRD_PARTY.md](plugin/THIRD_PARTY.md).
 
 <p align="center">
-  <sub>Built by <a href="https://github.com/YanKaFei">SaltCoffee</a> · 中文 · English · 한국어 · 日本語</sub><br>
+  <sub>Built by <a href="https://github.com/YanKaFei">SaltCoffee</a> · 中文 · English · 한국어 · 日本語 · Français</sub><br>
   <sub>If this saves you a render, a star helps other motion people find it.</sub>
 </p>
+
+---
+
+## Visual Ecosystem Matrix
+
+Eight repositories, one production chain from script to screen. Each works alone; together they compose. This README set is independent in five languages, with Chinese as the reference edition.
+
+| Module | What it is |
+|---|---|
+| [Costume](https://github.com/YanKaFei/Costume-Director-Vault-Starter) | Costume visual knowledge base: structure, material, garments and full looks |
+| [Art](https://github.com/YanKaFei/art-aesthetic-vault-2.0) | Art style vault: visual language as verifiable references and prompts |
+| [ASCII Cinema](https://github.com/YanKaFei/ascii-cinema-engine) | ASCII cinema engine: 240×120 character frames, deterministic rendering |
+| [ASCII H3](https://github.com/YanKaFei/ascii-h3-director) | ASCII / kinetic-type director: compile one line into a transformation chain |
+| [2D MV](https://github.com/YanKaFei/2d-limited-mv-studio) | 2D anime MV studio: one character image, one song, one finished film |
+| [Virtual Heroine](https://github.com/YanKaFei/virtual-heroine-atlas) | Virtual heroine atlas: 132 characters, design and virality dissected |
+| [Code Animation](https://github.com/YanKaFei/code-animation-design-studio) | Code-animation studio: MotionIR → Remotion → MP4 |
+| [Kitten Punch](https://github.com/YanKaFei/kitten-punch-screenwriting) | Screenwriting and script diagnosis: 14 evidence-based QC gates |
+
+<p align="center"><sub>Visual Ecosystem Matrix · Visual Ecosystem Matrix</sub></p>
