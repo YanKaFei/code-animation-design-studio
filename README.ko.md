@@ -78,7 +78,7 @@
 ## 작동 방식
 
 <p align="center">
-  <img src="assets/pipeline.svg" alt="Creative pipeline: brief → plan → route → MotionIR → Remotion → review gate" width="100%">
+  <img src="assets/pipeline-v2.svg" alt="Creative pipeline: brief → plan → route → MotionIR → Remotion → review gate" width="100%">
 </p>
 
 1. **브리프** — `creative-start`가 브리프 해시를 기록합니다.

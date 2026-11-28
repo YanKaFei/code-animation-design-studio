@@ -78,7 +78,7 @@ There is no model here. No upload, no queue, no black box. **The film is code** 
 ## How it works
 
 <p align="center">
-  <img src="assets/pipeline.svg" alt="Creative pipeline: brief → plan → route → MotionIR → Remotion → review gate" width="100%">
+  <img src="assets/pipeline-v2.svg" alt="Creative pipeline: brief → plan → route → MotionIR → Remotion → review gate" width="100%">
 </p>
 
 1. **Brief** — `creative-start` records the brief hash.

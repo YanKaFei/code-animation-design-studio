@@ -78,7 +78,7 @@
 ## 仕組み
 
 <p align="center">
-  <img src="assets/pipeline.svg" alt="Creative pipeline: brief → plan → route → MotionIR → Remotion → review gate" width="100%">
+  <img src="assets/pipeline-v2.svg" alt="Creative pipeline: brief → plan → route → MotionIR → Remotion → review gate" width="100%">
 </p>
 
 1. **ブリーフ** — `creative-start` がブリーフのハッシュを記録します。
