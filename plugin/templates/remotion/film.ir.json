@@ -1,0 +1,301 @@
+{
+  "version": 2,
+  "title": "Phase 1 Timing and Entity Proof",
+  "seed": "phase1-fixed-20261004",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "bpm": 120,
+  "palette": {
+    "background": "#101923",
+    "ink": "#f1f7fc",
+    "accent": "#66e0bb",
+    "muted": "#6ba8ce"
+  },
+  "shots": [
+    {
+      "id": "shot-a",
+      "component": "IRScene",
+      "durationFrames": 120,
+      "holdFrames": 30,
+      "information": "explicit global and local clocks; persistent entity",
+      "action": "local pulse / move",
+      "handoff": "hero-circle retains one full-film owner",
+      "transition": {
+        "type": "cut",
+        "frames": 0
+      },
+      "props": {}
+    },
+    {
+      "id": "shot-b",
+      "component": "IRScene",
+      "durationFrames": 120,
+      "holdFrames": 30,
+      "information": "explicit global and local clocks; persistent entity",
+      "action": "portal content and global cue",
+      "handoff": "hero-circle retains one full-film owner",
+      "transition": {
+        "type": "cut",
+        "frames": 0
+      },
+      "props": {}
+    }
+  ],
+  "score": {
+    "events": [
+      {
+        "id": "global-hit",
+        "start": 150,
+        "peak": 150,
+        "end": 170,
+        "sound": "hit",
+        "purpose": "bind hero-circle rotation, visual indicator, SFX and QA at B local30"
+      }
+    ],
+    "camera": [
+      {
+        "frame": 0,
+        "x": 0,
+        "y": 0,
+        "scale": 1,
+        "roll": 0
+      },
+      {
+        "frame": 90,
+        "x": 0,
+        "y": 0,
+        "scale": 1,
+        "roll": 0
+      },
+      {
+        "frame": 170,
+        "x": 20,
+        "y": 0,
+        "scale": 1.03,
+        "roll": 0
+      },
+      {
+        "frame": 239,
+        "x": 20,
+        "y": 0,
+        "scale": 1.03,
+        "roll": 0
+      }
+    ]
+  },
+  "motionIR": {
+    "version": 1,
+    "frameSpace": "global",
+    "fps": 30,
+    "width": 1280,
+    "height": 720,
+    "durationFrames": 240,
+    "shots": [
+      {
+        "id": "shot-a",
+        "startFrame": 0,
+        "durationFrames": 120,
+        "scene": "IRScene"
+      },
+      {
+        "id": "shot-b",
+        "startFrame": 120,
+        "durationFrames": 120,
+        "scene": "IRScene"
+      }
+    ],
+    "entities": [
+      {
+        "id": "hero-circle",
+        "kind": "circle",
+        "space": "screen",
+        "persistent": true,
+        "shotIds": [
+          "shot-a",
+          "shot-b"
+        ],
+        "initial": {
+          "x": 640,
+          "y": 360,
+          "scale": 1,
+          "rotation": 0,
+          "opacity": 1,
+          "radius": 60,
+          "strokeWidth": 8,
+          "color": "#66e0bb"
+        }
+      }
+    ],
+    "events": [
+      {
+        "id": "pulse-up",
+        "entityId": "hero-circle",
+        "timeSpace": "local",
+        "shotId": "shot-a",
+        "startFrame": 30,
+        "endFrame": 45,
+        "easing": "smooth",
+        "action": {
+          "type": "transform",
+          "properties": {
+            "scale": [
+              1,
+              1.2
+            ]
+          }
+        }
+      },
+      {
+        "id": "pulse-down",
+        "entityId": "hero-circle",
+        "timeSpace": "local",
+        "shotId": "shot-a",
+        "startFrame": 45,
+        "endFrame": 60,
+        "easing": "smooth",
+        "action": {
+          "type": "transform",
+          "properties": {
+            "scale": [
+              1.2,
+              1
+            ]
+          }
+        }
+      },
+      {
+        "id": "move",
+        "entityId": "hero-circle",
+        "timeSpace": "local",
+        "shotId": "shot-a",
+        "startFrame": 60,
+        "endFrame": 90,
+        "easing": "smooth",
+        "action": {
+          "type": "transform",
+          "properties": {
+            "x": [
+              640,
+              560
+            ],
+            "y": [
+              360,
+              340
+            ]
+          }
+        }
+      },
+      {
+        "id": "cue-stroke",
+        "entityId": "hero-circle",
+        "timeSpace": "global",
+        "startFrame": 150,
+        "endFrame": 160,
+        "cueId": "global-hit",
+        "easing": "smooth",
+        "action": {
+          "type": "transform",
+          "properties": {
+            "strokeWidth": [
+              8,
+              14
+            ]
+          }
+        }
+      },
+      {
+        "id": "cue-release",
+        "entityId": "hero-circle",
+        "timeSpace": "global",
+        "startFrame": 160,
+        "endFrame": 170,
+        "easing": "smooth",
+        "action": {
+          "type": "transform",
+          "properties": {
+            "strokeWidth": [
+              14,
+              8
+            ]
+          }
+        }
+      }
+    ],
+    "sharedElements": [
+      {
+        "id": "circle-portal",
+        "entityId": "hero-circle",
+        "fromShotId": "shot-a",
+        "toShotId": "shot-b",
+        "startFrame": 90,
+        "endFrame": 170,
+        "fromRole": "circle",
+        "toRole": "portal",
+        "easing": "smooth",
+        "from": {
+          "x": 560,
+          "y": 340,
+          "scale": 1,
+          "rotation": 0,
+          "opacity": 1,
+          "radius": 60,
+          "strokeWidth": 8,
+          "color": "#66e0bb"
+        },
+        "to": {
+          "x": 690,
+          "y": 360,
+          "scale": 3,
+          "rotation": 0,
+          "opacity": 1,
+          "radius": 90,
+          "strokeWidth": 8,
+          "color": "#66e0bb"
+        }
+      }
+    ],
+    "score": {
+      "events": [
+        {
+          "id": "global-hit",
+          "start": 150,
+          "peak": 150,
+          "end": 170,
+          "sound": "hit",
+          "purpose": "bind hero-circle rotation, visual indicator, SFX and QA at B local30"
+        }
+      ],
+      "camera": [
+        {
+          "frame": 0,
+          "x": 0,
+          "y": 0,
+          "scale": 1,
+          "roll": 0
+        },
+        {
+          "frame": 90,
+          "x": 0,
+          "y": 0,
+          "scale": 1,
+          "roll": 0
+        },
+        {
+          "frame": 170,
+          "x": 20,
+          "y": 0,
+          "scale": 1.03,
+          "roll": 0
+        },
+        {
+          "frame": 239,
+          "x": 20,
+          "y": 0,
+          "scale": 1.03,
+          "roll": 0
+        }
+      ]
+    }
+  }
+}

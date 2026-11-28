@@ -1,0 +1,30 @@
+{
+  "version":2,"title":"代码动画设计","seed":"motion-design-20261004","fps":30,"width":1920,"height":462,"bpm":120,"safeArea":0.05,
+  "palette":{"background":"#050607","ink":"#F0F1ED","accent":"#22EE88","muted":"#4169EB"},
+  "score":{
+    "events":[
+      {"id":"boot","start":0,"peak":18,"end":40,"sound":"tick","purpose":"从乱码到可读短词，建立字是主体"},
+      {"id":"breakup","start":42,"peak":54,"end":70,"sound":"hit","purpose":"短词碎片展开为共享字符场"},
+      {"id":"orbit","start":74,"peak":91,"end":125,"sound":"rise","purpose":"圆环承接指针，组织空间与焦点"},
+      {"id":"type","start":123,"peak":145,"end":185,"sound":"hit","purpose":"字形挤压回弹，形成主视觉冲击"},
+      {"id":"portal","start":184,"peak":202,"end":236,"sound":"rise","purpose":"共享圆环扩张，符号场接管，星形转箭头"},
+      {"id":"gather","start":239,"peak":260,"end":291,"sound":"hit","purpose":"密集词场收束到中文轮廓"},
+      {"id":"land","start":296,"peak":309,"end":341,"sound":"release","purpose":"复杂到简单，落在清楚的中文名称"}
+    ],
+    "camera":[
+      {"frame":0,"x":0,"y":0,"scale":1,"roll":0},
+      {"frame":42,"x":0,"y":0,"scale":1,"roll":0},
+      {"frame":54,"x":80,"y":-16,"scale":1.22,"roll":-2},
+      {"frame":91,"x":-170,"y":0,"scale":1,"roll":2},
+      {"frame":125,"x":0,"y":0,"scale":1.12,"roll":0},
+      {"frame":145,"x":0,"y":0,"scale":1,"roll":-1},
+      {"frame":185,"x":-60,"y":0,"scale":1.08,"roll":0},
+      {"frame":202,"x":0,"y":0,"scale":1.28,"roll":-6},
+      {"frame":236,"x":80,"y":0,"scale":1,"roll":0},
+      {"frame":260,"x":0,"y":0,"scale":1.05,"roll":0},
+      {"frame":296,"x":0,"y":0,"scale":1,"roll":0},
+      {"frame":359,"x":0,"y":0,"scale":1,"roll":0}
+    ]
+  },
+  "shots":[{"id":"continuous-world","component":"MotionDesign","durationFrames":360,"holdFrames":18,"information":"字、符号、图形与时间共同构成可编辑动画","action":"逐字拼装、字符碎裂、圆环交接、文字回弹、符号旋流、词场成字、中文落定","handoff":"共享元素保持识别，结束在代码动画设计","transition":{"type":"cut","frames":0},"props":{"openingText":"MAKE / MOVE","orbitText":"BUILD","heroText":"让字会动","portalText":"SHIFT","gatherText":"创意成形","finalText":"代码动画设计","tagline":"CODE → MOTION → DESIGN"}}]
+}

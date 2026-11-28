@@ -1,0 +1,4 @@
+interface:
+  display_name: "代码动画设计"
+  short_description: "设计动态镜头、文字形变与图形节奏"
+  default_prompt: "用 $code-animation-design 学习参考视频，先制作最难的动态镜头与字体变化实片验证，再完成可编辑代码动画。"

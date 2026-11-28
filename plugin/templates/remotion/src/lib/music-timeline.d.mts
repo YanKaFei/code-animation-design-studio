@@ -1,0 +1,19 @@
+import type {MotionEvent} from './motion-ir.mjs';
+export type Provenance={source:'auto'|'manual'|'corrected';original:unknown;corrections:Correction[]};
+export type Correction={revision:number;collection:string;id:string;reason:string;before:Record<string,unknown>;after:Record<string,unknown>};
+export type Confidence={confidence:number|null;confidenceUnavailable:boolean};
+export type TimedEvent=Provenance & Confidence & {id:string;index:number;timeSeconds:number;globalFrame:number;strength?:number};
+export type LyricToken=Provenance & Confidence & {id:string;text:string;textOffset:number;lineId?:string;wordIds?:string[];characterIds?:string[];status:'aligned'|'interpolated'|'manual'|'unresolved';startSeconds?:number;endSeconds?:number;startFrame?:number;endFrame?:number;tokenization?:'word'|'grapheme';score?:number;scoreType?:string};
+export interface LyricsTimeline {version:'1.0';authoritativeText:string;language:string;durationSeconds:number;durationFrames:number;fps:number;lines:LyricToken[];words:LyricToken[];characters:LyricToken[];alignment:{engine:string;scope:'supplied-text';realSongValidated:boolean;timingStatus:string}}
+export type MusicSection=Provenance & {id:string;index:number;timeSeconds:number;globalFrame:number;startSeconds:number;endSeconds:number;startFrame:number;endFrame:number;label:string;boundaryConfidence:number|null;labelConfidence:number|null;boundaryConfidenceUnavailable:boolean;labelConfidenceUnavailable:boolean};
+export interface MusicTimeline {version:'1.0';source:{path:string;sha256:string;sampleRate:number;channels:number;decodedSampleCount:number;originalSha256?:string};durationSeconds:number;durationFrames:number;fps:number;tempo:{estimatedBpm:number|null;confidence:number|null;confidenceUnavailable:boolean;candidates:{bpm:number;relativeWindowFrequency:number;confidence:number|null;confidenceUnavailable:boolean}[];changes:{timeSeconds:number;globalFrame:number;bpm:number}[];mode:string;tempoChangesStatus:string};beats:TimedEvent[];downbeats:(TimedEvent & {beatIndex:number;barIndex:number;beatInBar:1})[];onsets:TimedEvent[];energy:(TimedEvent & {rms:number;normalized:number;change:number;localPeak:boolean;spectralCentroidHz:number})[];sections:MusicSection[];accents:TimedEvent[];lyrics?:LyricsTimeline;analysis:Record<string,unknown>;rhythm:{macro:unknown[];meso:{status:'AVAILABLE'|'UNKNOWN';bars:unknown[];groups:unknown[];phrasesStatus:'UNKNOWN'};micro:MusicEventRef[]};correctionHistory:Correction[]}
+export type MusicEventRef={sourceType:'beat'|'downbeat'|'onset'|'section'|'lyric'|'accent';sourceId:string;timeSeconds:number;globalFrame:number};
+export function deepFreeze<T>(x:T):Readonly<T>;
+export function createLyrics(text:string,options:{language?:string;durationSeconds:number;fps:number}):LyricsTimeline;
+export function alignLyrics(x:LyricsTimeline,evidence:({id:string;kind:'words'|'characters';status:LyricToken['status'];startSeconds?:number;endSeconds?:number;confidence?:number|null;score?:number;scoreType?:string})[],options?:{engine?:string;realSongValidated?:boolean}):LyricsTimeline;
+export function validateLyrics(x:LyricsTimeline):LyricsTimeline;
+export function normalizeMusic(raw:Record<string,unknown>,options?:{fps?:number;lyrics?:LyricsTimeline}):MusicTimeline;
+export function validateMusic(x:MusicTimeline):MusicTimeline;
+export function applyOverrides(x:MusicTimeline,override:{version:'1.0';operations:{collection:string;id:string;reason:string;set:Record<string,unknown>}[]}):MusicTimeline;
+export function resolveMusicEvent(x:MusicTimeline,ref:Pick<MusicEventRef,'sourceType'|'sourceId'>):MusicEventRef;
+export function bindMusicEvent(x:MusicTimeline,ref:Pick<MusicEventRef,'sourceType'|'sourceId'>,options:{id:string;entityId:string;durationFrames:number;easing?:'linear'|'smooth';properties:MotionEvent['action']['properties']}):{event:MotionEvent;reference:MusicEventRef};

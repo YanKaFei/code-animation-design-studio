@@ -1,0 +1,16 @@
+.DS_Store
+**/.DS_Store
+
+# dependencies
+node_modules/
+**/node_modules/
+
+# local build / render artifacts
+work/
+review/
+.render-*/
+*.log
+
+# platform binaries are fetched locally (GPL + size) — see plugin/runtime/bin/README.md
+plugin/runtime/bin/ffmpeg-*
+!plugin/runtime/bin/README.md

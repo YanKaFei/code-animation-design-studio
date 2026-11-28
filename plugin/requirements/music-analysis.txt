@@ -1,0 +1,4 @@
+librosa==0.11.0
+numba==0.61.2
+numpy==2.2.6
+# Analysis only. Isolated Python 3.12 ARM64 is tested. Full transitive lock in delivery.

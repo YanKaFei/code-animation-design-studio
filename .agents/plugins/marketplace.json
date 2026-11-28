@@ -1,0 +1,20 @@
+{
+  "name": "code-animation-design-studio-local",
+  "interface": {
+    "displayName": "代码动画设计 · 本地试用"
+  },
+  "plugins": [
+    {
+      "name": "code-animation-design-studio",
+      "source": {
+        "source": "local",
+        "path": "./plugin"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

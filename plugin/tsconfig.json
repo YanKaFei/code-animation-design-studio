@@ -1,0 +1,37 @@
+{
+  /**
+   * PLUGIN-LEVEL TYPECHECK CONFIG.
+   *
+   * ⚠ WHY THIS FILE EXISTS AT plugin/ ROOT.
+   *
+   * All 25 of the plugin's `.ts`/`.tsx` sources live in `templates/remotion/src`, but that directory's own
+   * `tsconfig.json` is written for a **GENERATED PROJECT**: it has `"include": ["src", "film.json"]`, which resolves
+   * against a project created by `framecode init` — not against the template's own tree. **The template's own source
+   * was therefore never type-checked by anything.** Before this file, `npm run typecheck` did not exist, so the
+   * previously reported "typecheck PASS" had no reproducible entrypoint.
+   *
+   * This config points at the real source and is run from `plugin/`, so `templates/remotion/node_modules` (once
+   * installed) supplies `react`, `remotion` and `three`.
+   *
+   * ⚠ MISSING DEPENDENCIES MUST NOT READ AS A PASS. `npm run typecheck` refuses to report success while the modules
+   * below are absent and says exactly which ones. See `scripts/typecheck.mjs`.
+   */
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "allowJs": true,
+    /** the runtime and script layers are plain ESM JavaScript and are NOT annotated; do not pretend to check them */
+    "checkJs": false,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "types": []
+  },
+  "include": ["templates/remotion/src/**/*.ts", "templates/remotion/src/**/*.tsx"],
+  "exclude": ["**/node_modules", "**/work", "**/out"]
+}

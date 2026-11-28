@@ -1,0 +1,14 @@
+export type GlobalFrame = Readonly<{space:'global';value:number}>;
+export type LocalFrame = Readonly<{space:'local';value:number}>;
+export type Seconds = Readonly<{space:'seconds';value:number}>;
+type ResolvedShot = {from:number;durationFrames:number};
+export function globalFrame(value:number):GlobalFrame;
+export function localFrame(value:number):LocalFrame;
+export function seconds(value:number):Seconds;
+export function globalFrameToSeconds(frame:GlobalFrame,fps:number):Seconds;
+export function secondsToGlobalFrame(time:Seconds,fps:number):GlobalFrame;
+export function shotStartGlobalFrame(shot:ResolvedShot):GlobalFrame;
+export function shotEndGlobalFrame(shot:ResolvedShot):GlobalFrame;
+export function globalToLocalFrame(frame:GlobalFrame,shot:ResolvedShot):LocalFrame;
+export function localToGlobalFrame(frame:LocalFrame,shot:ResolvedShot):GlobalFrame;
+export function shotProgress(frame:GlobalFrame,shot:ResolvedShot):number;

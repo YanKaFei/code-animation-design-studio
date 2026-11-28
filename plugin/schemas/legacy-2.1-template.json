@@ -1,0 +1,35 @@
+{
+  "schema": "LegacyTemplateFingerprint/v1",
+  "pluginVersion": "2.1.0",
+  "components": [
+    "Title",
+    "CodeProof",
+    "Vector",
+    "Timeline",
+    "Diagram",
+    "Space",
+    "MotionDesign"
+  ],
+  "files": {
+    "src/Film.tsx": "0ac21241baaba57f596dd16c1c255f856f16736c5b94cb510c073ebe8ea02a90",
+    "src/components/KineticText.tsx": "a364ba232acf36f1e92e866011b6d8228071d7ec69c23a96b1078dfd0caec85e",
+    "src/components/MotionDesign.tsx": "f7fcd56e4358cd42f4971dea427fde488ed0b8147f1d7f457b9fa72c110a03be",
+    "src/components/Scenes.tsx": "2f76fe04eecca20864487e215ef149292fc0a83268b3ff2fa67f418b2543b1c4",
+    "src/components/Space.tsx": "66d0ee113f44f21e82a8b0d670b04df0b9c1e289f547ddf118d176142cde5194",
+    "src/components/SymbolField.tsx": "09378c3da2f6eb678910463e616dd0b45faa00d1ddead2a62c564fb95c5bc2cb",
+    "src/components/VectorMotif.tsx": "25f3f3d187e52c96adcd3023045e392c189b55e3411ec209f13c57a3fa65337a",
+    "src/index.tsx": "642fc2b2ac4da1e87446803fd7b22aa35bd7c0fae9378a15750c17a8efcc6823",
+    "src/lib/camera-recipes.mjs": "1183489a504be98e77a1666669a12096e1623b62a634eabad9cf8a0deb8096c4",
+    "src/lib/cameraMoves.mjs": "66662d602b5f1cc63da804169ceedd5da79ce33ce299888706dc3b2c2ec4d647",
+    "src/lib/motion-core.mjs": "7f0c22e1b7527270bdc3ee54e05bd980312eaee67b7615551ecf89dc770c81cb",
+    "src/lib/motion-score.mjs": "6f0f90d870544a2356ce9b2726a838278064edf7d7a2b713932354d005687a18",
+    "src/lib/svg-motion.mjs": "e5ac941257e7e98d46e9cc7c4182f7608b682158f098e46e99f71002d3887ad7",
+    "src/lib/timeline.mjs": "1f171742ef16b9de07ebc77b41736fe8dea4626d3da4f74074dfb0bc89c4b9a0",
+    "src/registry.tsx": "a875d4ca92e78cb95e4b7d97cc5b473685227952922f7a39eaa289d358859430",
+    "src/style.css": "e43e73958b6b9a4d6f271d53e8aa69b755b89685ec38f5708b0ccde70e150fcf",
+    "src/types.ts": "d41c65b593471dae3ae09dddba68016e2aca95a9b5cafb254239e995e3407b09",
+    "package.json": "3ba1134a4e25268331525d360ff579bc157f42d45bf500693476233411d0f306",
+    "package-lock.json": "4c46ce25855ae613c2f30868e88cdf4c75e7a61ffcf62dd99beca1a2efd537e9",
+    "tsconfig.json": "dc19d9841e16975392a4545f4a29c4475782f86bfe484eca1d3be47f425375da"
+  }
+}

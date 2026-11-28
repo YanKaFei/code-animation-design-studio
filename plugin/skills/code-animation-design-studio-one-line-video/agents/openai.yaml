@@ -1,0 +1,6 @@
+interface:
+  display_name: "一句话代码视频"
+  short_description: "一句话制作完整代码宣传片，含随机镜头、UI、字体、字幕与配乐"
+  default_prompt: "用 $one-line-video 生成一个拉康精神分析宣传视频。"
+policy:
+  allow_implicit_invocation: true

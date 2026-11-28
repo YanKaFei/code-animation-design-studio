@@ -1,0 +1,170 @@
+{
+  "version": 2,
+  "title": "帧码导演",
+  "seed": "framecode-launch-20261003",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "bpm": 108,
+  "safeArea": 0.07,
+  "palette": {
+    "background": "#F2F0EC",
+    "ink": "#111111",
+    "accent": "#D32027",
+    "muted": "#8A8A85"
+  },
+  "shots": [
+    {
+      "id": "opening",
+      "component": "Title",
+      "durationFrames": 88,
+      "holdFrames": 35,
+      "information": "视频可以由可编辑代码构成",
+      "action": "花括号撑开文字遮罩，落定后留出阅读",
+      "handoff": "从标题进入可执行的帧计算",
+      "narration": "代码写成视频。",
+      "transition": {
+        "type": "cut",
+        "frames": 0
+      },
+      "props": {
+        "headline": "把代码写成视频",
+        "subhead": "帧码导演 · FrameCode Director",
+        "label": "FRAMECODE / 01",
+        "footer": "代码视频工坊 · 2.0"
+      }
+    },
+    {
+      "id": "frame-clock",
+      "component": "CodeProof",
+      "durationFrames": 118,
+      "holdFrames": 48,
+      "information": "画面属性由当前帧号决定",
+      "action": "代码逐行出现，右侧圆弧使用同一帧号旋转",
+      "handoff": "圆弧运动交接到三个矢量状态",
+      "narration": "每帧都有依据。",
+      "transition": {
+        "type": "wipe",
+        "frames": 12
+      },
+      "props": {
+        "headline": "让时间变成代码",
+        "subhead": "同一帧号 → 同一位置 → 可重复渲染",
+        "lines": [
+          "const frame = useCurrentFrame();",
+          "const angle = spinAngle(frame, fps);",
+          "<g transform={`rotate(${angle} 18 18)`}>",
+          "  <path d={arcPath} />",
+          "</g>"
+        ],
+        "label": "FRAME / 02",
+        "filename": "VectorMotif.tsx · 片段"
+      }
+    },
+    {
+      "id": "vector-states",
+      "component": "Vector",
+      "durationFrames": 96,
+      "holdFrames": 37,
+      "information": "微动效用于区分可读状态",
+      "action": "圆点、条形与圆弧逐个入场并循环",
+      "handoff": "三种运动收束成时间线段落",
+      "narration": "形状表达变化。",
+      "transition": {
+        "type": "wipe",
+        "frames": 12
+      },
+      "props": {
+        "headline": "形状开始说话",
+        "subhead": "矢量动效 · 属性由帧计算",
+        "motifs": [
+          "dots",
+          "bars",
+          "spin"
+        ],
+        "labels": [
+          "等待",
+          "响应",
+          "进行"
+        ],
+        "label": "VECTOR / 03"
+      }
+    },
+    {
+      "id": "timing",
+      "component": "Timeline",
+      "durationFrames": 114,
+      "holdFrames": 44,
+      "information": "每个段落应有不同的信息和阅读时长",
+      "action": "时间线分段依次建立，游标抵达最终落点",
+      "handoff": "二维时间秩序交接给三维空间层次",
+      "narration": "节奏服务信息。",
+      "transition": {
+        "type": "wipe",
+        "frames": 12
+      },
+      "props": {
+        "headline": "节奏不必平均",
+        "subhead": "先建立 · 再证明 · 最后停留",
+        "blocks": [
+          {
+            "label": "提出",
+            "weight": 3
+          },
+          {
+            "label": "证明",
+            "weight": 5
+          },
+          {
+            "label": "揭示",
+            "weight": 2
+          },
+          {
+            "label": "停留",
+            "weight": 4
+          }
+        ],
+        "note": "示意编排；各镜头实际帧数见 film.json",
+        "label": "TIMELINE / 04"
+      }
+    },
+    {
+      "id": "space",
+      "component": "Space",
+      "durationFrames": 100,
+      "holdFrames": 40,
+      "information": "空间运动可以与清晰字幕同时存在",
+      "action": "相机沿同一方向靠近三张实体几何板，落位留停顿",
+      "handoff": "从空间主体切回可读的作品名称",
+      "narration": "把层次带入空间。",
+      "transition": {
+        "type": "fade",
+        "frames": 12
+      },
+      "props": {
+        "headline": "平面与空间，一起编排",
+        "subhead": "真实 Three.js 镜头 · 文字保持可读"
+      }
+    },
+    {
+      "id": "ending",
+      "component": "Title",
+      "durationFrames": 104,
+      "holdFrames": 64,
+      "information": "交付物包含成片与可编辑工程",
+      "action": "名称从括号内揭示，保持最终记忆帧",
+      "handoff": "结束在作品名称与可编辑性",
+      "narration": "帧码导演，继续创作。",
+      "transition": {
+        "type": "fade",
+        "frames": 12
+      },
+      "props": {
+        "headline": "帧码导演",
+        "subhead": "成片可播放 · 工程可编辑",
+        "label": "FRAMECODE / 06",
+        "footer": "FrameCode Director · 2.0"
+      }
+    }
+  ]
+}

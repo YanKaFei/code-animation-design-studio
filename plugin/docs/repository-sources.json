@@ -1,0 +1,82 @@
+[
+  {
+    "repository": "svg-net/SVG",
+    "url": "https://github.com/svg-net/SVG",
+    "inspected_at": "2026-10-03",
+    "branch": "master",
+    "tree_sha": "e74a8b0c9a1c52e02a3fe1580bde52453fd96a94",
+    "tree_complete": true,
+    "pushed_at": "2026-07-22T18:39:49Z",
+    "license": "MS-PL",
+    "read_files": [
+      "README.md",
+      "license.txt",
+      "Source/Svg.csproj"
+    ]
+  },
+  {
+    "repository": "remotion-dev/trailer",
+    "url": "https://github.com/remotion-dev/trailer",
+    "inspected_at": "2026-10-03",
+    "branch": "main",
+    "tree_sha": "63c2a66f2c7780f64c85c26e5f872daa31d9545c",
+    "tree_complete": true,
+    "pushed_at": "2024-03-18T12:59:32Z",
+    "license": null,
+    "read_files": [
+      "README.md",
+      "package.json",
+      "src/Main.tsx",
+      "src/Terminal.tsx",
+      "src/Video.tsx",
+      "src/InspectAndRefactor.tsx",
+      "src/CodeFrame.tsx",
+      "src/Trailer.tsx",
+      "src/FadeTransition.tsx",
+      "src/Transition.tsx",
+      "src/Intro/Intro.tsx",
+      "src/Intro/Arc.tsx"
+    ]
+  },
+  {
+    "repository": "remotion-dev/remotion",
+    "url": "https://github.com/remotion-dev/remotion",
+    "inspected_at": "2026-10-03",
+    "branch": "main",
+    "tree_sha": null,
+    "tree_complete": false,
+    "pushed_at": "2026-10-03T08:48:03Z",
+    "license": "NOASSERTION",
+    "read_files": [
+      "LICENSE.md",
+      "README.md",
+      "package.json",
+      "packages/captions/package.json",
+      "packages/renderer/package.json",
+      "packages/renderer/src/render-media.ts",
+      "packages/core/package.json",
+      "packages/core/src/use-current-frame.ts",
+      "packages/three/package.json",
+      "packages/transitions/package.json"
+    ],
+    "commit_sha": "e385a83dbde54179c0457ad90b7d7c3a4b6ab44a",
+    "note": "完整递归树下载中断；已检查 README/许可证及 core、renderer、three、captions、transitions 的选定源码。"
+  },
+  {
+    "repository": "SamHerbert/SVG-Loaders",
+    "url": "https://github.com/SamHerbert/SVG-Loaders",
+    "inspected_at": "2026-10-03",
+    "branch": "master",
+    "tree_sha": "561eacac2f46e2b02e48df547324dcea94a6a1c5",
+    "tree_complete": true,
+    "pushed_at": "2025-01-02T15:41:35Z",
+    "license": "MIT",
+    "read_files": [
+      "LICENSE.md",
+      "README.md",
+      "svg-loaders/three-dots.svg",
+      "svg-loaders/tail-spin.svg",
+      "svg-loaders/bars.svg"
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+# Code Animation Design Studio
+
+> Deterministic, code-rendered motion design for AI agents. A Codex plugin and DeepSeek Harness–ready toolchain: MotionIR → Remotion → MP4, with frame-exact review evidence and a final gate that refuses to ship films nobody has watched.
+
+Status: `3.0.0-alpha.7` · internal alpha · macOS arm64 · Node ≥ 22 · Chrome · ffmpeg/ffprobe required.
+
+## Primary
+
+- [English README](https://github.com/YanKaFei/code-animation-design-studio/blob/main/README.md)
+- [简体中文 README](https://github.com/YanKaFei/code-animation-design-studio/blob/main/README.zh-CN.md)
+- [한국어 README](https://github.com/YanKaFei/code-animation-design-studio/blob/main/README.ko.md)
+- [日本語 README](https://github.com/YanKaFei/code-animation-design-studio/blob/main/README.ja.md)
+- [Demo video (12 s, MP4)](https://github.com/YanKaFei/code-animation-design-studio/blob/main/assets/media/demo.mp4)
+
+## Docs
+
+- [Unified creative workflow](https://github.com/YanKaFei/code-animation-design-studio/blob/main/plugin/docs/UNIFIED_INTERNAL_ALPHA_WORKFLOW.md)
+- [MotionIR v1](https://github.com/YanKaFei/code-animation-design-studio/blob/main/plugin/docs/architecture/MOTION_IR_V1.md)
+- [Project module authoring](https://github.com/YanKaFei/code-animation-design-studio/blob/main/plugin/docs/PROJECT_MODULE_AUTHORING.md)
+- [QA evidence protocol](https://github.com/YanKaFei/code-animation-design-studio/blob/main/plugin/docs/QA_EVIDENCE_PROTOCOL.md)
+- [Reference library](https://github.com/YanKaFei/code-animation-design-studio/blob/main/plugin/docs/REFERENCE_LIBRARY.md)
+- [DeepSeek Harness integration](https://github.com/YanKaFei/code-animation-design-studio/blob/main/docs/DSH.md)
+- [Third-party notices](https://github.com/YanKaFei/code-animation-design-studio/blob/main/plugin/THIRD_PARTY.md)
+
+## Capabilities
+
+- `StructuredInformationField` — type field opens a reading gap for an anchor (INTEGRATED / NOT_VALIDATED)
+- `VisualCarrierTakeover` — two-phrase carrier handoff (INTEGRATED / NOT_VALIDATED)
+- `TypographyMaterialField` — macro text ⇄ persistent material field (INTEGRATED / NOT_VALIDATED)
+- `SpatialStage` — bounded 2.5D planar stage (INTEGRATED / NOT_VALIDATED)
+
+## Notes
+
+- CLI: `plugin/scripts/framecode.mjs` — 48 commands for plan, validate, compile, render, review, evidence.
+- Skills: `plugin/skills/` — 8 skills, main entry `code-animation-design-studio`.
+- License: MIT for original code; third-party components keep their own licenses. The FFmpeg binary is not redistributed.
+- No AI video generation, no cloud rendering, no telemetry.

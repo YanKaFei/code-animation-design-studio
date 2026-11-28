@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "title": "你的影片主题",
+  "seed": "replace-with-authored-seed",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "bpm": 108,
+  "safeArea": 0.07,
+  "palette": {
+    "background": "#F2F0EC",
+    "ink": "#111111",
+    "accent": "#D32027",
+    "muted": "#8A8A85"
+  },
+  "shots": [
+    {
+      "id": "opening",
+      "component": "Title",
+      "durationFrames": 120,
+      "holdFrames": 60,
+      "information": "请填写本镜头新增的信息",
+      "action": "请填写实际可见动作",
+      "handoff": "请填写落点或下个镜头的连接",
+      "narration": "",
+      "transition": {
+        "type": "cut",
+        "frames": 0
+      },
+      "props": {
+        "headline": "你的影片主题",
+        "subhead": "替换为具体内容"
+      }
+    }
+  ]
+}

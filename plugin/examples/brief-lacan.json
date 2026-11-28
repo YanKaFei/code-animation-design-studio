@@ -1,0 +1,94 @@
+{
+  "topic": "拉康精神分析",
+  "prompt": "生成一个拉康精神分析宣传视频",
+  "audience": "对精神分析与哲学感兴趣的初学者",
+  "cta": "从一句话，开始追问。",
+  "sources": [
+    {
+      "title": "Stanford Encyclopedia of Philosophy — Jacques Lacan",
+      "url": "https://plato.stanford.edu/entries/lacan/"
+    }
+  ],
+  "scenes": [
+    {
+      "kind": "hero",
+      "headline": "你说的「我」",
+      "subhead": "从哪里来？",
+      "label": "SUBJECT / 01",
+      "narration": "你说的我，从哪里来？",
+      "items": [
+        "镜像",
+        "语言",
+        "欲望"
+      ],
+      "information": "先提出自我的来源问题"
+    },
+    {
+      "kind": "mirror",
+      "headline": "镜像中的自我",
+      "subhead": "外部形象，参与自我的形成。",
+      "label": "MIRROR / 02",
+      "narration": "镜像中的形象，参与自我的形成。",
+      "items": [
+        "身体经验",
+        "外部形象",
+        "镜像认同"
+      ],
+      "information": "外部形象与自我认同的关系"
+    },
+    {
+      "kind": "network",
+      "headline": "语言，并非背景",
+      "subhead": "沿着能指的关系，重新理解主体。",
+      "label": "SIGNIFIER / 03",
+      "narration": "沿着能指的关系，重新理解主体。",
+      "items": [
+        "言说",
+        "能指",
+        "关系",
+        "主体"
+      ],
+      "information": "从孤立词语转向能指之间的关系"
+    },
+    {
+      "kind": "path",
+      "headline": "欲望，仍在继续",
+      "subhead": "得到一个对象，未必终止追问。",
+      "label": "DESIRE / 04",
+      "narration": "得到一个对象，未必终止欲望的追问。",
+      "items": [
+        "想要",
+        "获得",
+        "仍然",
+        "追问"
+      ],
+      "information": "对象获得之后仍有新的追问"
+    },
+    {
+      "kind": "layers",
+      "headline": "三个概念入口",
+      "subhead": "想象界 / 象征界 / 实在界",
+      "label": "REGISTERS / 05",
+      "narration": "从想象界、象征界与实在界，展开阅读。",
+      "items": [
+        "想象界",
+        "象征界",
+        "实在界"
+      ],
+      "information": "提出三界作为继续学习的概念入口"
+    },
+    {
+      "kind": "cta",
+      "headline": "拉康精神分析",
+      "subhead": "镜像 · 语言 · 欲望",
+      "label": "BEGIN / 06",
+      "narration": "拉康精神分析。从一句话，开始追问。",
+      "items": [
+        "概念入门",
+        "重新阅读",
+        "开启追问"
+      ],
+      "information": "把概念兴趣转向下一步阅读"
+    }
+  ]
+}

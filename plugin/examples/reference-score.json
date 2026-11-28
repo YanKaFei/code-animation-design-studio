@@ -1,0 +1,15 @@
+{
+  "schema": "ReferenceScore/v1",
+  "fps": 30,
+  "durationFrames": 120,
+  "events": [
+    {"id":"foundation","voice":"sub","startFrame":0,"durationFrames":18,"hz":48,"gain":0.43},
+    {"id":"key-left","voice":"pluck","startFrame":8,"durationFrames":11,"hz":294,"gain":0.23,"pan":-0.46},
+    {"id":"key-right","voice":"pluck","startFrame":15,"durationFrames":12,"hz":440,"gain":0.23,"pan":0.46},
+    {"id":"stereo-trace","voice":"resonator","startFrame":26,"durationFrames":24,"hz":147,"gain":0.31,"pan":-0.15},
+    {"id":"offbeat","voice":"hat","startFrame":41,"durationFrames":7,"gain":0.20,"pan":0.55},
+    {"id":"shift","voice":"sub","startFrame":58,"durationFrames":17,"hz":59,"gain":0.55},
+    {"id":"new-plan","voice":"resonator","startFrame":58,"durationFrames":34,"hz":196,"gain":0.35,"pan":0.1},
+    {"id":"release","voice":"air","startFrame":96,"durationFrames":24,"hz":79,"gain":0.17,"pan":-0.25}
+  ]
+}

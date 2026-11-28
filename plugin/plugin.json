@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "code-animation-design-studio",
+  "version": "3.0.0-alpha.7",
+  "description": "Code Animation Design Studio — the unified 2.1 production workflow and MotionIR code authoring workbench.",
+  "author": {
+    "name": "Coffee · local Codex production workflow"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "代码动画设计 · 统一版",
+        "shortDescription": "从视觉构思、编写动画到渲染审片",
+        "longDescription": "合并 2.1 制作流程和 0.2 项目级代码工作台：支持快制、自定义与混合路线；保留原有镜头、字体、声音、字幕及旧工程接续。新作使用同一 MotionIR 与 Remotion；生成的代码须事前授权。当前为本机 Alpha。",
+        "developerName": "Coffee · Codex",
+        "category": "Productivity",
+        "capabilities": [
+          "Write"
+        ],
+        "defaultPrompt": [
+          "用 $code-animation-design-studio 为我的创意提出三种不同的视觉建构方案，先不要渲染。",
+          "用 $code-animation-design-studio 根据我选定的方案制作低分辨率动态预演和带时间码的审片证据。",
+          "用 $code-animation-design-studio 审查已有预演，提出可回滚的导演修订方案。"
+        ]
+      }
+    }
+  }
+}

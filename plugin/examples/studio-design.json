@@ -1,0 +1,15 @@
+{
+  "schema": "StudioDesign/v1",
+  "id": "one-band-migration",
+  "planId": "replace-with-your-plan-id",
+  "title": "方向迁移",
+  "clock": {"fps": 30, "frames": 120},
+  "treatment": "保留不动的底部参照，让一段很窄的斜向线材重新组织画面。",
+  "referenceLearn": "借鉴由对比的方向变化传递视线。",
+  "referenceAvoid": "不借用识别性的徽标、字体、纹理或原有转场。",
+  "mediumMove": "旧线段的交接位置改变，使主阅读方向发生变化。",
+  "palette": {"paper": "#171817", "hero": "#efeee8", "support": "#b6b6ae", "accent": "#e2f5a5", "accentRule": "只标记接合点。"},
+  "typography": {"role": "none", "rule": "由方向与间距引导阅读，不添加标题。"},
+  "signatureEvent": "shared-edge",
+  "events": [{"id": "shared-edge", "label": "接合边", "subject": "同一组线段", "before": "两束线段各自延伸", "change": "端点朝彼此移动", "after": "形成一条共享边", "miss": "交界只变亮，位置和连接不变", "negativeSpace": "左下留空，底部作为不动参照", "frame": 51, "window": [35, 75], "region": [0.16, 0.18, 0.83, 0.76]}]
+}

@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VisualConstructionPlan v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "id",
+    "briefSha256",
+    "VisualMetaphor",
+    "SourceStructure",
+    "TransformationRule",
+    "MaterialIdentity",
+    "SpatialRelations",
+    "TemporalRelations",
+    "TargetStructure",
+    "ObservableEvidence",
+    "RuntimeRequirements",
+    "requiredMechanisms",
+    "music"
+  ],
+  "properties": {
+    "VisualMetaphor": {
+      "type": "string",
+      "minLength": 12
+    },
+    "SourceStructure": {
+      "type": "string",
+      "minLength": 12
+    },
+    "TransformationRule": {
+      "type": "string",
+      "minLength": 12
+    },
+    "MaterialIdentity": {
+      "type": "string",
+      "minLength": 12
+    },
+    "SpatialRelations": {
+      "type": "string",
+      "minLength": 12
+    },
+    "TemporalRelations": {
+      "type": "string",
+      "minLength": 12
+    },
+    "TargetStructure": {
+      "type": "string",
+      "minLength": 12
+    },
+    "ObservableEvidence": {
+      "type": "string",
+      "minLength": 12
+    },
+    "RuntimeRequirements": {
+      "type": "string",
+      "minLength": 12
+    },
+    "schema": {
+      "const": "VisualConstructionPlan/v2"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "briefSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "requiredMechanisms": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "implementation",
+          "causalRole"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "implementation": {
+            "enum": [
+              "existing",
+              "project-module"
+            ]
+          },
+          "capabilityId": {
+            "type": "string"
+          },
+          "causalRole": {
+            "type": "string",
+            "minLength": 12
+          },
+          "neededPrimitive": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "music": {
+      "type": "object",
+      "required": [
+        "role"
+      ],
+      "properties": {
+        "role": {
+          "enum": [
+            "BACKGROUND_ONLY",
+            "VERIFIED_TIMELINE",
+            "NO_MUSIC"
+          ]
+        },
+        "eventRequirements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "timeline": {
+          "type": "object"
+        },
+        "phraseBindings": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      }
+    }
+  }
+}

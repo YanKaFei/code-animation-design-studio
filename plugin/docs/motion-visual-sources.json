@@ -1,0 +1,28 @@
+{
+  "queried_at": "2026-10-04",
+  "vault": "~/Desktop/知识（能指）库/art-aesthetic-vault/",
+  "reference": "User-provided local ultrawide opening video; original media excluded from plugin",
+  "semantic_query": "黑底 荧光 代码 字符 排版",
+  "candidates": [
+    "digital-art",
+    "neo-geo",
+    "minimalism-art",
+    "conceptual-art"
+  ],
+  "layers_used": [
+    "digital-art: algorithmic screen forms",
+    "neo-geo composition: repetition and geometric grid"
+  ],
+  "palette_origin": "Observed reference inspired original black/green/blue/white palette",
+  "shot_query": "动感 字体 快切 穿越",
+  "shot_candidates": [
+    "text-as-mask",
+    "transition-travel",
+    "flying-words"
+  ],
+  "camera_note": "Screen-world transforms are 2D; camera recipes are separate movement parameters, not style layers",
+  "compose_subject": "original kinetic typography and procedural ASCII symbol fields on a black screen surface, green blue and white accents",
+  "compose_conflicts": [],
+  "compose_dropped": [],
+  "interpretation": "Authored aesthetic layers, not quantitative measurements of the film."
+}

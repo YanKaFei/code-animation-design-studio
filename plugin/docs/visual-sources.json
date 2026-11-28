@@ -1,0 +1,22 @@
+{
+  "queried_at": "2026-10-03",
+  "vault": "~/Desktop/知识（能指）库/art-aesthetic-vault/",
+  "semantic_query": "信息图形 排版 几何",
+  "candidates": [
+    "neo-geo",
+    "handraw-029",
+    "handraw-010",
+    "swiss-style"
+  ],
+  "selected": "swiss-style",
+  "layers_used": [
+    "style: strict mathematical grid and aligned typography",
+    "composition: left-aligned hierarchy and clear negative space",
+    "color: #111111, #F2F0EC, #D32027, #8A8A85"
+  ],
+  "camera_note": "2D orthographic; 3D segment borrows palette/order only, not the Swiss flat-camera layer",
+  "shot_recipe": "brace-expand",
+  "compose_conflicts": [],
+  "compose_dropped": [],
+  "interpretation": "Vault cards are authored visual interpretations, not measured film frame data."
+}
