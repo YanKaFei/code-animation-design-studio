@@ -29,16 +29,16 @@
 
 <p align="center"><sub>全部由本工具链渲染 · 每条 2–3 秒 · 自动循环</sub></p>
 
-<p align="center"><img src="assets/media/clips/01-assemble.webp" alt="逐字拼装" width="100%"></p>
+<p align="center"><img src="assets/media/loops/01-assemble.webp" alt="逐字拼装" width="100%"></p>
 <p align="center"><sub><b>01 · 逐字拼装</b>　乱码逐字解析，拼出开场短词</sub></p>
 
-<p align="center"><img src="assets/media/clips/02-type.webp" alt="字形挤压回弹" width="100%"></p>
+<p align="center"><img src="assets/media/loops/02-type.webp" alt="字形挤压回弹" width="100%"></p>
 <p align="center"><sub><b>02 · 字形回弹</b>　主视觉字形压缩、过冲，然后落定</sub></p>
 
-<p align="center"><img src="assets/media/clips/03-portal.webp" alt="符号场与传送门" width="100%"></p>
+<p align="center"><img src="assets/media/loops/03-portal.webp" alt="符号场与传送门" width="100%"></p>
 <p align="center"><sub><b>03 · 符号场与传送门</b>　字符场接管画面，星形变形成箭头</sub></p>
 
-<p align="center"><img src="assets/media/clips/04-land.webp" alt="词场成字" width="100%"></p>
+<p align="center"><img src="assets/media/loops/04-land.webp" alt="词场成字" width="100%"></p>
 <p align="center"><sub><b>04 · 词场成字</b>　密集字符收束成品牌名，画面落定</sub></p>
 
 <p align="center"><sub>完整 12 秒成片 → <a href="assets/media/demo.mp4">demo.mp4</a> · 1920×462 / 30 fps / 3 MB</sub></p>

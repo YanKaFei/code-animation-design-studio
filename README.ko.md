@@ -29,16 +29,16 @@
 
 <p align="center"><sub>이 툴체인으로 직접 렌더링 · 각 2–3초 · 자동 반복</sub></p>
 
-<p align="center"><img src="assets/media/clips/01-assemble.webp" alt="글자 조립" width="100%"></p>
+<p align="center"><img src="assets/media/loops/01-assemble.webp" alt="글자 조립" width="100%"></p>
 <p align="center"><sub><b>01 · 글자 조립</b> — 스크램블이 열리는 단어로 풀립니다</sub></p>
 
-<p align="center"><img src="assets/media/clips/02-type.webp" alt="타입 압축" width="100%"></p>
+<p align="center"><img src="assets/media/loops/02-type.webp" alt="타입 압축" width="100%"></p>
 <p align="center"><sub><b>02 · 타입 압축</b> — 히어로 라인이 압축·오버슈트한 뒤 정착합니다</sub></p>
 
-<p align="center"><img src="assets/media/clips/03-portal.webp" alt="심볼 필드와 포털" width="100%"></p>
+<p align="center"><img src="assets/media/loops/03-portal.webp" alt="심볼 필드와 포털" width="100%"></p>
 <p align="center"><sub><b>03 · 심볼 필드와 포털</b> — 심볼 필드가 화면을 인수하고 별이 화살표로 변형됩니다</sub></p>
 
-<p align="center"><img src="assets/media/clips/04-land.webp" alt="단어가 이름이 되다" width="100%"></p>
+<p align="center"><img src="assets/media/loops/04-land.webp" alt="단어가 이름이 되다" width="100%"></p>
 <p align="center"><sub><b>04 · 단어가 이름이 되다</b> — 밀집 필드가 브랜드 라인으로 수렴합니다</sub></p>
 
 <p align="center"><sub>전체 12초 영상 → <a href="assets/media/demo.mp4">demo.mp4</a> · 1920×462 / 30 fps / 3 MB</sub></p>

@@ -29,16 +29,16 @@
 
 <p align="center"><sub>このツールチェーンで直接レンダリング · 各 2〜3 秒 · 自動ループ</sub></p>
 
-<p align="center"><img src="assets/media/clips/01-assemble.webp" alt="文字の組み立て" width="100%"></p>
+<p align="center"><img src="assets/media/loops/01-assemble.webp" alt="文字の組み立て" width="100%"></p>
 <p align="center"><sub><b>01 · 文字の組み立て</b> — スクランブルが開幕の言葉に解ける</sub></p>
 
-<p align="center"><img src="assets/media/clips/02-type.webp" alt="タイプの圧縮" width="100%"></p>
+<p align="center"><img src="assets/media/loops/02-type.webp" alt="タイプの圧縮" width="100%"></p>
 <p align="center"><sub><b>02 · タイプの圧縮</b> — ヒーロー行が圧縮・オーバーシュートして着地</sub></p>
 
-<p align="center"><img src="assets/media/clips/03-portal.webp" alt="シンボルフィールドとポータル" width="100%"></p>
+<p align="center"><img src="assets/media/loops/03-portal.webp" alt="シンボルフィールドとポータル" width="100%"></p>
 <p align="center"><sub><b>03 · シンボルフィールドとポータル</b> — シンボルフィールドが画面を引き継ぎ、星が矢印へ変形</sub></p>
 
-<p align="center"><img src="assets/media/clips/04-land.webp" alt="言葉が名前になる" width="100%"></p>
+<p align="center"><img src="assets/media/loops/04-land.webp" alt="言葉が名前になる" width="100%"></p>
 <p align="center"><sub><b>04 · 言葉が名前になる</b> — 密集フィールドがブランド名へ収束</sub></p>
 
 <p align="center"><sub>本編 12 秒 → <a href="assets/media/demo.mp4">demo.mp4</a> · 1920×462 / 30 fps / 3 MB</sub></p>

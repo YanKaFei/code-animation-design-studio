@@ -29,16 +29,16 @@
 
 <p align="center"><sub>Rendered by this toolchain · 2–3 s each · loops automatically</sub></p>
 
-<p align="center"><img src="assets/media/clips/01-assemble.webp" alt="Glyph assembly" width="100%"></p>
+<p align="center"><img src="assets/media/loops/01-assemble.webp" alt="Glyph assembly" width="100%"></p>
 <p align="center"><sub><b>01 · Glyph assembly</b> — scramble resolves into the opening words</sub></p>
 
-<p align="center"><img src="assets/media/clips/02-type.webp" alt="Type compression" width="100%"></p>
+<p align="center"><img src="assets/media/loops/02-type.webp" alt="Type compression" width="100%"></p>
 <p align="center"><sub><b>02 · Type compression</b> — the hero line squeezes, overshoots, lands</sub></p>
 
-<p align="center"><img src="assets/media/clips/03-portal.webp" alt="Symbol field and portal" width="100%"></p>
+<p align="center"><img src="assets/media/loops/03-portal.webp" alt="Symbol field and portal" width="100%"></p>
 <p align="center"><sub><b>03 · Field & portal</b> — the symbol field takes over; a star morphs into an arrow</sub></p>
 
-<p align="center"><img src="assets/media/clips/04-land.webp" alt="Words become the name" width="100%"></p>
+<p align="center"><img src="assets/media/loops/04-land.webp" alt="Words become the name" width="100%"></p>
 <p align="center"><sub><b>04 · Words become the name</b> — the dense field collapses into the brand line</sub></p>
 
 <p align="center"><sub>Full 12-second film → <a href="assets/media/demo.mp4">demo.mp4</a> · 1920×462 / 30 fps / 3 MB</sub></p>
