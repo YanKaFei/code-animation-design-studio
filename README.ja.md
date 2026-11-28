@@ -77,22 +77,9 @@
 
 ## 仕組み
 
-```mermaid
-flowchart TD
-  A["ブリーフ"] --> B["VisualConstructionPlan v2<br/>（エージェントが執筆）"]
-  B --> C{"Creative Router"}
-  C -->|"FAST"| D["DirectorPlan"]
-  C -->|"CUSTOM / HYBRID"| E["プロジェクトモジュール<br/>（型付き / サンドボックス評価）"]
-  D --> F["MotionIR v1"]
-  E --> F
-  F --> G["Remotion<br/>純粋なフレーム関数"]
-  G --> H["review<br/>スチル + 反復 seek"]
-  H --> I["render → MP4"]
-  H --> J["QA 証跡<br/>SHA-256 バインド"]
-  I --> K{"人によるレビュー"}
-  K -->|"承認"| L["最終納品"]
-  K -->|"修正"| D
-```
+<p align="center">
+  <img src="assets/pipeline.svg" alt="Creative pipeline: brief → plan → route → MotionIR → Remotion → review gate" width="100%">
+</p>
 
 1. **ブリーフ** — `creative-start` がブリーフのハッシュを記録します。
 2. **構成計画** — エージェントが「何が目に見えて変わるか」を書きます。スタイルカードではありません。

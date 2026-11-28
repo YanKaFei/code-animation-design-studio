@@ -77,22 +77,9 @@
 
 ## 工作流
 
-```mermaid
-flowchart TD
-  A["创意 Brief"] --> B["VisualConstructionPlan v2<br/>（Agent 撰写）"]
-  B --> C{"Creative Router"}
-  C -->|"FAST"| D["DirectorPlan"]
-  C -->|"CUSTOM / HYBRID"| E["项目模块<br/>类型化 / 沙箱求值"]
-  D --> F["MotionIR v1"]
-  E --> F
-  F --> G["Remotion<br/>纯帧函数"]
-  G --> H["review<br/>静帧 + 重复 seek"]
-  H --> I["render → MP4"]
-  H --> J["QA 证据<br/>SHA-256 绑定"]
-  I --> K{"人工审片"}
-  K -->|"通过"| L["最终交付"]
-  K -->|"修订"| D
-```
+<p align="center">
+  <img src="assets/pipeline.svg" alt="Creative pipeline: brief → plan → route → MotionIR → Remotion → review gate" width="100%">
+</p>
 
 1. **Brief** — `creative-start` 记录创意哈希。
 2. **建构计划** — Agent 写"什么可见地发生了变化"，而不是一张风格卡。

@@ -77,22 +77,9 @@
 
 ## 작동 방식
 
-```mermaid
-flowchart TD
-  A["브리프"] --> B["VisualConstructionPlan v2<br/>(에이전트 작성)"]
-  B --> C{"Creative Router"}
-  C -->|"FAST"| D["DirectorPlan"]
-  C -->|"CUSTOM / HYBRID"| E["프로젝트 모듈<br/>(타입 지정 / 샌드박스 평가)"]
-  D --> F["MotionIR v1"]
-  E --> F
-  F --> G["Remotion<br/>순수 프레임 함수"]
-  G --> H["review<br/>스틸 + 반복 seek"]
-  H --> I["render → MP4"]
-  H --> J["QA 증거<br/>SHA-256 바인딩"]
-  I --> K{"사람 검토"}
-  K -->|"승인"| L["최종 납품"]
-  K -->|"수정"| D
-```
+<p align="center">
+  <img src="assets/pipeline.svg" alt="Creative pipeline: brief → plan → route → MotionIR → Remotion → review gate" width="100%">
+</p>
 
 1. **브리프** — `creative-start`가 브리프 해시를 기록합니다.
 2. **구성 계획** — 에이전트가 "무엇이 눈에 보이게 변하는가"를 씁니다. 스타일 카드가 아닙니다.

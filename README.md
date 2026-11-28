@@ -77,22 +77,9 @@ There is no model here. No upload, no queue, no black box. **The film is code** 
 
 ## How it works
 
-```mermaid
-flowchart TD
-  A["Brief"] --> B["VisualConstructionPlan v2<br/>(written by the agent)"]
-  B --> C{"Creative Router"}
-  C -->|"FAST"| D["DirectorPlan"]
-  C -->|"CUSTOM / HYBRID"| E["Project module<br/>(typed, sandboxed eval)"]
-  D --> F["MotionIR v1"]
-  E --> F
-  F --> G["Remotion<br/>pure frame functions"]
-  G --> H["review<br/>stills + repeat seeks"]
-  H --> I["render → MP4"]
-  H --> J["QA evidence<br/>SHA-256 bound"]
-  I --> K{"Human review"}
-  K -->|"approved"| L["final delivery"]
-  K -->|"revise"| D
-```
+<p align="center">
+  <img src="assets/pipeline.svg" alt="Creative pipeline: brief → plan → route → MotionIR → Remotion → review gate" width="100%">
+</p>
 
 1. **Brief** — `creative-start` records the brief hash.
 2. **Construction plan** — the agent writes *what visibly changes*, not a style card.
