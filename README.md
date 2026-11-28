@@ -181,7 +181,7 @@ node ~/code-animation-design-studio/plugin/scripts/framecode.mjs capabilities
 
 ```
 .
-├── assets/                  横幅、演示视频、静帧、终端卡片
+├── assets/                  横幅、演示视频、短片片段、终端卡片
 ├── docs/                   仓库级文档（DSH 接入等）
 ├── plugin/                  Codex 插件本体
 │   ├── skills/              8 个 Agent Skill

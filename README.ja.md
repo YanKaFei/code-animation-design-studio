@@ -181,7 +181,7 @@ node ~/code-animation-design-studio/plugin/scripts/framecode.mjs capabilities
 
 ```
 .
-├── assets/                  バナー、デモ映像、スチル、ターミナルカード
+├── assets/                  バナー、デモ映像、ショートクリップ、ターミナルカード
 ├── docs/                    リポジトリ直下のドキュメント（DSH 連携など）
 ├── plugin/                  Codex プラグイン本体
 │   ├── skills/              8 個のエージェントスキル

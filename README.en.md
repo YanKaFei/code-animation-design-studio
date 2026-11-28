@@ -181,7 +181,7 @@ Run `node scripts/framecode.mjs capabilities` for the machine-readable truth. **
 
 ```
 .
-├── assets/                  banner, demo video, stills, terminal card
+├── assets/                  banner, demo video, short clips, terminal card
 ├── docs/                    project-level docs (this repo)
 ├── plugin/                  the Codex plugin
 │   ├── skills/              8 agent skills

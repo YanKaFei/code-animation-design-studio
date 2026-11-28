@@ -181,7 +181,7 @@ node ~/code-animation-design-studio/plugin/scripts/framecode.mjs capabilities
 
 ```
 .
-├── assets/                  배너, 데모 영상, 스틸, 터미널 카드
+├── assets/                  배너, 데모 영상, 짧은 클립, 터미널 카드
 ├── docs/                    저장소 수준 문서 (DSH 연동 등)
 ├── plugin/                  Codex 플러그인 본체
 │   ├── skills/              8개 에이전트 스킬
